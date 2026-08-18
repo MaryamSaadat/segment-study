@@ -1,0 +1,59 @@
+{
+  "guidelines": [
+    {
+      "id": "g1",
+      "text": "Avoid over-describing and do not include non-essential visual details",
+      "type": "ynna"
+    },
+    {
+      "id": "g2",
+      "text": "Use pronouns only when it is clear whom they refer to.",
+      "type": "ynna"
+    },
+    {
+      "id": "g3",
+      "text": "Describe shape, size, texture, or color only when appropriate to the content.",
+      "type": "ynna"
+    },
+    {
+      "id": "g4",
+      "text": "Describe objectively without personal interpretation or commentary, and do not censor content.",
+      "type": "ynna"
+    },
+    {
+      "id": "g5",
+      "text": "Do not alter, filter, or exclude content\u2014describe what you see while ensuring simplicity and succinctness.",
+      "type": "ynna"
+    },
+    {
+      "id": "g6",
+      "text": "Prioritize relevance when describing actions to avoid affecting the user experience.",
+      "type": "ynna"
+    },
+    {
+      "id": "g7",
+      "text": "Emphasize the most essential aspects of a scene to help the viewer follow, understand, and appreciate the content.",
+      "type": "ynna"
+    },
+    {
+      "id": "g8",
+      "text": "Audio descriptions should include details about characters, locations, time, circumstances, on-screen actions, and on-screen text when relevant.",
+      "type": "ynna"
+    },
+    {
+      "id": "g9",
+      "text": "Describe only what a sighted viewer can see",
+      "type": "ynna"
+    },
+    {
+      "id": "g10",
+      "text": "Descriptions should convey facial expressions, body language, and reactions.",
+      "type": "ynna"
+    }
+  ],
+  "accuracy": {
+    "id": "accuracy",
+    "text": "Is this visual description accurate \u2014 does it match what you see in the segment?",
+    "type": "yn"
+  }
+}

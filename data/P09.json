@@ -1,0 +1,641 @@
+{
+  "participant": "P09",
+  "videos": [
+    {
+      "video_id": "7443975251760827678",
+      "category": "Society",
+      "file": "videos/7443975251760827678.mp4",
+      "duration": 61.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 20.0,
+          "visual_description": "A white book page is shown from a slightly overhead perspective, revealing a motivational quote. The page is slightly curved, and a soft, textured background is visible behind it."
+        },
+        {
+          "idx": 2,
+          "start": 20.0,
+          "end": 40.0,
+          "visual_description": "A white book page is shown from a slightly overhead perspective, revealing a motivational quote. The page is slightly curved, and a soft, textured background is visible behind it."
+        },
+        {
+          "idx": 3,
+          "start": 40.0,
+          "end": 62.0,
+          "visual_description": "A white book page is shown from a slightly overhead perspective, revealing a motivational quote. The page is slightly curved, and a soft, textured background is visible behind it."
+        }
+      ]
+    },
+    {
+      "video_id": "7535253429447314710",
+      "category": "Anime & Comics",
+      "file": "videos/7535253429447314710.mp4",
+      "duration": 18.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A close-up shot shows a man's face from the forehead to the bridge of the nose. He has dark hair, purple eyes, and appears to be sweating, with a tense expression."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "A close-up shot of a man's bare muscular back, showing prominent red veins and muscle definition."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 19.0,
+          "visual_description": "A close-up shot of a man wearing a white Adidas baseball cap and a dark shirt. He has a mischievous, almost sinister smile on his face."
+        }
+      ]
+    },
+    {
+      "video_id": "7326969262818774318",
+      "category": "Education",
+      "file": "videos/7326969262818774318.mp4",
+      "duration": 28.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 8.0,
+          "visual_description": "A woman with dreadlocks and a white one-shoulder top stands in a kitchen, facing the camera, gesturing with both hands as she speaks."
+        },
+        {
+          "idx": 2,
+          "start": 8.0,
+          "end": 22.0,
+          "visual_description": "The woman is still in the kitchen, facing the camera. She points her right index finger to her left side, gesturing downwards as she lists foods."
+        },
+        {
+          "idx": 3,
+          "start": 22.0,
+          "end": 28.0,
+          "visual_description": "The woman sits in front of an open laptop, which displays a website with text and images. She gestures with her hands as if typing or scrolling."
+        }
+      ]
+    },
+    {
+      "video_id": "7562228837501668630",
+      "category": "Relationship",
+      "file": "videos/7562228837501668630.mp4",
+      "duration": 17.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A close-up shows a man's hand lightly touching the fingers of a seated woman in what appears to be a public transport vehicle."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The man's hand is shown reaching out and intertwining fingers with the woman's hand, holding it gently."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "A man with a checkered jacket is braiding a woman's long dark hair while she is seated."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "A man gently places a yellow flower behind a smiling blonde woman's ear as they stand close, looking at each other."
+        },
+        {
+          "idx": 5,
+          "start": 9.0,
+          "end": 12.0,
+          "visual_description": "The camera focuses on the hands of a couple walking down a beautifully designed staircase, holding hands."
+        },
+        {
+          "idx": 6,
+          "start": 12.0,
+          "end": 14.0,
+          "visual_description": "A man in a light cap kneels down to tie the shoelace of a person wearing white sneakers, captured from a high angle."
+        },
+        {
+          "idx": 7,
+          "start": 14.0,
+          "end": 16.0,
+          "visual_description": "A woman's arm extends from a car window, and a man outside the car holds her hand, with bright blue lights in the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7573108995703983390",
+      "category": "Food",
+      "file": "videos/7573108995703983390.mp4",
+      "duration": 6.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A woman with braided hair is sitting at a table in a restaurant, eating a long, breaded stick with melted cheese from a large basket containing chicken wings and dipping sauces. She takes a bite and then stretches the cheese."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 6.0,
+          "visual_description": "A man wearing a black beanie is sitting at a table, taking a large bite out of a burger with bacon and cheese, served with fries in a paper-lined basket."
+        }
+      ]
+    },
+    {
+      "video_id": "7478027592684014891",
+      "category": "Shows",
+      "file": "videos/7478027592684014891.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man wearing a plaid shirt and a light blue sweater draped over his shoulders is speaking intensely to another man who is partially visible behind him."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The man in the plaid shirt bends down to pick up a large potted plant while another man in a blue polo shirt and glasses watches him, gesturing slightly."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The man in the plaid shirt stands up, yelling with an agitated expression, then raises his arm and throws a white cushion across the frame. Another man in a blue polo shirt watches in the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7511071300895477038",
+      "category": "Beauty Care",
+      "file": "videos/7511071300895477038.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "Two light-skinned hands with fists clenched are held together in the center of the frame, slowly beginning to separate. A gold ring is visible on the ring finger of the left hand."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "The hands continue to move apart, spreading their fingers to reveal light pink, oval-shaped nails. The camera slowly zooms out, bringing a blurry young woman's face into the background as the hands fully spread out, palms facing the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7524738939962330399",
+      "category": "Animals",
+      "file": "videos/7524738939962330399.mp4",
+      "duration": 16.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "An orange and white cat emerges its face upside down from a brown paper bag, then quickly flips to an upright position and looks around."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "A tabby cat's face appears inside a brown paper bag, looking straight at the camera with wide eyes, then slowly blinks."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "A black and white cat's face appears inside a brown paper bag, initially with squinted eyes, then slowly opens them while looking at the camera."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 16.0,
+          "visual_description": "The camera provides an extreme close-up of a white cat's pink nose and mouth, showing its whiskers, as its mouth slightly opens to reveal a single fang."
+        }
+      ]
+    },
+    {
+      "video_id": "7544120260681633056",
+      "category": "Technology",
+      "file": "videos/7544120260681633056.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A person is seen holding a white box labeled \"Aura+ Triple Aero 15.6 Pro Max\" and placing it onto a wooden table."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The box is open, revealing a black triple monitor setup. A person places a silver laptop onto the integrated stand of the monitor setup, which is on a wooden table."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "A hand plugs a silver USB-C cable into the side of the laptop. The view then shifts to show the triple monitors extended and displaying various web pages, with a person adjusting one of the side monitors."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The full triple monitor setup is shown from a slightly elevated angle, with the laptop screen and the two extended monitors displaying different web pages on a wooden table."
+        }
+      ]
+    },
+    {
+      "video_id": "7399954819407940871",
+      "category": "Outfit",
+      "file": "videos/7399954819407940871.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A person is holding up a pink floral dress with ruffles and a floral print, showcasing its design."
+        },
+        {
+          "idx": 999,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "The scene returns to the woman dancing and jumping with the dog, but the dog is now standing still and intently looking towards a doorway."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "A woman with long blonde wavy hair, wearing a pink floral dress, smiles and poses, showing off the dress as she twirls and adjusts her hair."
+        }
+      ]
+    },
+    {
+      "video_id": "7534091131911523615",
+      "category": "Sports",
+      "file": "videos/7534091131911523615.mp4",
+      "duration": 38.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A woman with long, dark hair, wearing a white crop top and light blue jeans, stands at a Topgolf bay at night. She holds a golf club, walks onto the hitting mat, swings, and hits a golf ball. After the swing, she turns and looks towards the camera."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "The woman, now wearing a black long-sleeved crop top and black leggings, is seen from behind at the Topgolf range at night. She takes a full swing with a golf club and hits the ball."
+        },
+        {
+          "idx": 3,
+          "start": 12.0,
+          "end": 20.0,
+          "visual_description": "A man casually walks, dragging a golf club, past a table where people are seated. The woman, wearing a white crop top, gray patterned pants, and white heels, walks with a golf club to a hitting mat, prepares her stance, and executes a golf swing."
+        },
+        {
+          "idx": 4,
+          "start": 20.0,
+          "end": 25.0,
+          "visual_description": "The camera follows a golf ball as it flies through the air towards illuminated targets on the Topgolf course. The woman is then seen reacting excitedly to her shot, pointing to her chest with a look of surprise and satisfaction."
+        },
+        {
+          "idx": 5,
+          "start": 25.0,
+          "end": 29.0,
+          "visual_description": "The woman, wearing a brown patterned long-sleeved top, black pants, and white high-heeled boots, stands at a Topgolf bay with a city skyline in the background. She takes a powerful swing with her golf club and then smiles and poses."
+        },
+        {
+          "idx": 6,
+          "start": 29.0,
+          "end": 38.0,
+          "visual_description": "The woman, wearing a black crop top, black leather-like pants, and black high-heeled boots, is at a Topgolf bay. She swings her golf club, hits the ball, and then turns to the camera, smiling and seemingly proud of her shot."
+        }
+      ]
+    },
+    {
+      "video_id": "7537821610154134806",
+      "category": "Fitness & Health",
+      "file": "videos/7537821610154134806.mp4",
+      "duration": 18.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A woman in a black crop top and grey sweatpants stands, her hands briefly gesturing near her waist."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "The woman on a yoga mat performs cat-cow pose, arching her back, then rounding it."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "The woman is on all fours on a yoga mat, performing bird-dog by extending one arm and the opposite leg."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "The woman lies on her back on a yoga mat, performing bicycle crunches by moving her bent legs in a cycling motion."
+        },
+        {
+          "idx": 5,
+          "start": 15.0,
+          "end": 17.0,
+          "visual_description": "The woman lies on her back on a yoga mat, performing pelvic lifts by raising her hips off the ground."
+        }
+      ]
+    },
+    {
+      "video_id": "7531113723205897485",
+      "category": "Cars",
+      "file": "videos/7531113723205897485.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A close-up shot shows a hand pointing at a bolt on the underside of a car, then pushing and pulling the bolt as it slides back and forth in a suspension component."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "The camera pans slightly to reveal more of the car's undercarriage and suspension, then the hand pushes firmly on a suspension part causing it to move, and points back to the loose bolt."
+        }
+      ]
+    },
+    {
+      "video_id": "7382381111130803499",
+      "category": "Games",
+      "file": "videos/7382381111130803499.mp4",
+      "duration": 17.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A close-up shot of a Nintendo Switch with grey joy-con controllers attached, displaying its home screen with various game icons. A finger taps the screen."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 5.0,
+          "visual_description": "The Nintendo Switch screen shows a red background with a gray Nintendo 64 controller icon and \"MATURE 17+\" text, indicating a game loading."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 7.0,
+          "visual_description": "The Nintendo Switch screen displays game covers for \"PERFECT DARK\" and \"Turok: Dinosaur Hunter\" against a dark background, inside what appears to be a game selection interface. A finger taps the screen."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The Nintendo Switch screen is back on the home menu with game icons. A finger taps on another 'Mature 17+' icon, and a pop-up appears asking to close the current software."
+        },
+        {
+          "idx": 5,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The Nintendo Switch screen shows a pop-up window with the text \"Close the software you are currently using?\" and two options: \"Cancel\" and \"Close\". A finger taps the \"Close\" button."
+        },
+        {
+          "idx": 6,
+          "start": 11.0,
+          "end": 13.0,
+          "visual_description": "The Nintendo Switch screen shows a red background with a gray Nintendo 64 controller icon and \"Nintendo Switch Online\" text. A hand presses the purple joystick on the left Joy-Con."
+        },
+        {
+          "idx": 7,
+          "start": 13.0,
+          "end": 17.0,
+          "visual_description": "The Nintendo Switch screen transitions to a grid view displaying numerous colorful Nintendo 64 game covers, filling the entire screen."
+        }
+      ]
+    },
+    {
+      "video_id": "7531570373771447583",
+      "category": "Singing & Dancing",
+      "file": "videos/7531570373771447583.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A man in a white shirt and shorts is seated in a gaming chair, moving his body rhythmically, seemingly singing and dancing. A woman in a black top and glasses, wrapped in a blanket, sits next to him, smiling and observing his actions."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "The man continues to sing, leaning closer to the woman. The woman playfully pushes his leg away while laughing."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "The man rises from his chair and walks towards the woman, still singing and dancing. He leans over her with a smile, and she looks up at him, laughing."
+        }
+      ]
+    },
+    {
+      "video_id": "7277278675630869803",
+      "category": "Drama",
+      "file": "videos/7277278675630869803.mp4",
+      "duration": 61.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 9.0,
+          "visual_description": "A young woman with blonde hair, wearing a blue top, interacts with a small purple box. She then looks directly at the camera with a surprised expression, pointing her finger up."
+        },
+        {
+          "idx": 2,
+          "start": 9.0,
+          "end": 22.0,
+          "visual_description": "The young woman looks confused, then startled, turning her head as if listening intently. She continues to hold the purple box in her hand."
+        },
+        {
+          "idx": 3,
+          "start": 22.0,
+          "end": 28.0,
+          "visual_description": "The young woman looks surprised, then relieved and excited, smiling. She holds the purple box and looks around."
+        },
+        {
+          "idx": 4,
+          "start": 28.0,
+          "end": 33.0,
+          "visual_description": "The young woman is in a different room with a pink neon sign in the background. She looks serious and makes a gesture with her hand, as if feeling something, then smiles slightly."
+        },
+        {
+          "idx": 5,
+          "start": 33.0,
+          "end": 39.0,
+          "visual_description": "The young woman looks surprised and makes a flicking motion with her fingers, then smiles again."
+        },
+        {
+          "idx": 6,
+          "start": 39.0,
+          "end": 46.0,
+          "visual_description": "The young woman scrunches her nose in disgust, then uses her hand to fan away a bad smell, with a look of discomfort."
+        },
+        {
+          "idx": 7,
+          "start": 46.0,
+          "end": 51.0,
+          "visual_description": "The young woman smiles, then discreetly whispers with her hand covering her mouth."
+        },
+        {
+          "idx": 8,
+          "start": 51.0,
+          "end": 61.0,
+          "visual_description": "The young woman smiles, then looks down, then up with a shocked expression, appearing distressed."
+        }
+      ]
+    },
+    {
+      "video_id": "7364156888168074529",
+      "category": "Family",
+      "file": "videos/7364156888168074529.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A woman with short blonde hair, wearing a light blue t-shirt and a patterned skirt, stands in a dark parking lot next to a silver car at night. She looks directly at the camera with a gentle expression."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The woman, still in the parking lot at night, raises her right arm and waves towards the camera while smiling warmly."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 14.0,
+          "visual_description": "The woman continues to smile, lowers her arm, and then playfully sways her hips and moves her arms in a small dance motion."
+        }
+      ]
+    },
+    {
+      "video_id": "7564750927928806687",
+      "category": "Lipsync",
+      "file": "videos/7564750927928806687.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A laptop screen displays lines of a song against a colorful, blurry background. The lines \"And so I wake in the morning and I step outside\" and \"And I take a deep breath and I get real high\" are visible, with the first line being highlighted. The laptop keyboard is in the foreground."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The laptop screen continues to display song lines. The line \"And I scream from the top of my lungs\" is now highlighted against the colorful background."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 13.0,
+          "visual_description": "On the laptop screen, the line \"\"What's going on?\"\" becomes highlighted, followed by \"And I say, hey-ey-ey-ey-ey\". The colorful background remains."
+        },
+        {
+          "idx": 4,
+          "start": 13.0,
+          "end": 18.0,
+          "visual_description": "The laptop screen shows the line \"Hey-ey-ey\" highlighted, then the line \"I said, \"Hey, what's going on?\"\" is highlighted against the gradient background."
+        },
+        {
+          "idx": 5,
+          "start": 18.0,
+          "end": 22.0,
+          "visual_description": "The laptop screen highlights the line \"And I say, hey-ey-ey-ey-ey\" then \"Hey-ey-ey\" again. The laptop keyboard is still visible at the bottom."
+        }
+      ]
+    },
+    {
+      "video_id": "7501779263482252566",
+      "category": "Daily Life",
+      "file": "videos/7501779263482252566.mp4",
+      "duration": 33.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 14.0,
+          "visual_description": "A person is seen using a hammer to secure wooden planks, which are part of a concrete mold, around a structure of rebar. They carefully adjust the position of the planks to ensure proper alignment."
+        },
+        {
+          "idx": 2,
+          "start": 14.0,
+          "end": 19.0,
+          "visual_description": "A man demonstrates applying adhesive to the back of a tile and then carefully presses it onto a wall, ensuring proper alignment with the previously installed tiles."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 29.0,
+          "visual_description": "The man marks a tile with a pencil, drawing a diagonal line, and then places it on a tile cutter to precisely cut along the marked line."
+        },
+        {
+          "idx": 4,
+          "start": 29.0,
+          "end": 33.0,
+          "visual_description": "A man pours concrete from a wheelbarrow into a narrow foundation trench, utilizing a broken PVC pipe as a funnel to guide the mixture over the rebar."
+        }
+      ]
+    },
+    {
+      "video_id": "7463638751789600042",
+      "category": "Comedy",
+      "file": "videos/7463638751789600042.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "Two women are seated on a gray carpet in front of a couch, both laughing hysterically. The woman on the left, with dark hair, covers her face with her hands and leans back, while the woman on the right, with blonde hair, clutches her stomach and claps her hands."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 13.0,
+          "visual_description": "The two women continue to laugh intensely on the floor. They briefly lean towards each other, touching hands and heads, before pulling apart and continuing their laughter, with the dark-haired woman covering her face again."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 79
+}

@@ -1,0 +1,605 @@
+{
+  "participant": "P07",
+  "videos": [
+    {
+      "video_id": "7316989786965789985",
+      "category": "Comedy",
+      "file": "videos/7316989786965789985.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A man with a dark beard wearing a black baseball cap with two white owl logos looks directly at the camera, making a \"shush\" gesture with his right index finger, then slowly shakes his head while maintaining a skeptical expression."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "The man continues to look at the camera, his skeptical expression intensifying as he widens his eyes slightly, shaking his head to emphasize his disbelief."
+        }
+      ]
+    },
+    {
+      "video_id": "7437634237798583598",
+      "category": "Cars",
+      "file": "videos/7437634237798583598.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A man in a blue uniform stands in front of a partially disassembled truck engine in a garage, holding a blue lifting arm."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "A mechanic in a blue uniform and gloves lies on a creeper under a vehicle, reaching up with a wrench to work on the underside."
+        }
+      ]
+    },
+    {
+      "video_id": "7559424574727720223",
+      "category": "Sports",
+      "file": "videos/7559424574727720223.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A football player in a blue jersey with number 44 is performing a front flip in the end zone of a football stadium with spectators in the background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 10.0,
+          "visual_description": "The same football player is now on the sidelines, chest bumping and laughing with another player in a blue jersey number 28 and other team personnel."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "The football player in blue jersey number 44 is back on the field, performing another front flip in the end zone."
+        }
+      ]
+    },
+    {
+      "video_id": "7070257489593290027",
+      "category": "Animals",
+      "file": "videos/7070257489593290027.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "Underwater view from a penguin's perspective shows a school of small, silver fish swimming in rapid movements above."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The penguin's head is visible at the bottom of the frame, looking up as a very dense school of small, shimmering fish swarms closely overhead and around."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The penguin releases a stream of bubbles from its mouth as it swims, and the school of fish temporarily disperses, offering a clearer view of the open water."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "A massive school of small, fast-moving fish reappears, forming a dense wall of bodies that swim intensely around the camera until the end of the video."
+        }
+      ]
+    },
+    {
+      "video_id": "7485266309220175122",
+      "category": "Anime & Comics",
+      "file": "videos/7485266309220175122.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A digital painting of a girl with dark hair and facial piercings is displayed, showing initial shading on her face, particularly around the eyes and nose."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The digital painting progresses with more detailed rendering of the girl's long dark hair, showing individual strands, and initial shading begins on her left shoulder and arm."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The focus shifts to the girl's left arm and hand as the artist refines the skin tones and contours, adding depth to the drawing."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 11.0,
+          "visual_description": "A broader view of the girl's upper body is shown, with detailed shading on her tank top and further refinement of her hair, as light is added, seemingly from a laptop screen in the background."
+        },
+        {
+          "idx": 5,
+          "start": 11.0,
+          "end": 15.0,
+          "visual_description": "The digital painting is nearly complete, with the artist adding final touches, further refining shadows and highlights on the girl's neck and shoulder, enhancing the overall realism."
+        }
+      ]
+    },
+    {
+      "video_id": "7102531848135380270",
+      "category": "Relationship",
+      "file": "videos/7102531848135380270.mp4",
+      "duration": 28.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man in a grey sweatshirt is looking down at his hand, which he is tapping with a knife. He then winces and looks up."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 17.0,
+          "visual_description": "The man in the grey sweatshirt smiles and rubs his hands together while talking. He makes various hand gestures."
+        },
+        {
+          "idx": 3,
+          "start": 17.0,
+          "end": 27.0,
+          "visual_description": "A man with a towel draped over his head peeks out from behind a white door with a sad expression, speaking."
+        }
+      ]
+    },
+    {
+      "video_id": "7558814526922132758",
+      "category": "Beauty Care",
+      "file": "videos/7558814526922132758.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 8.0,
+          "visual_description": "A young woman with long blonde hair, wearing a maroon top, applies contour makeup to her chest. She uses a contour stick to draw lines between and above her breasts, then blends the makeup with a brush."
+        },
+        {
+          "idx": 2,
+          "start": 8.0,
+          "end": 13.0,
+          "visual_description": "The young woman smiles and gestures with her hands, showcasing her chest which now appears more defined. She then winks and points to her lip piercing."
+        }
+      ]
+    },
+    {
+      "video_id": "7319236410295258399",
+      "category": "Shows",
+      "file": "videos/7319236410295258399.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man in a plaid shirt with a light blue sweater draped over his shoulders speaks animatedly, looking off-screen to his right."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The man in the plaid shirt gestures with his hands towards another man in a light blue polo shirt, who stands near a large potted plant. A third man in a white shirt leans over the plant in the background."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "The man in the plaid shirt looks exasperated and speaks, gesturing with his hands. In the background, other men are seen moving and arranging chairs."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The man in the plaid shirt raises a white object in his hand and then drops it. The scene then cuts to the man in the blue polo shirt, who is now holding a cell phone."
+        }
+      ]
+    },
+    {
+      "video_id": "7553974803703614742",
+      "category": "Society",
+      "file": "videos/7553974803703614742.mp4",
+      "duration": 60.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "An overhead map shows the Mediterranean Sea and surrounding land with various small white boat icons appearing in the sea, eventually forming a flotilla that then multiplies and turns dark gray, followed by red explosions among the boats."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 13.0,
+          "visual_description": "The map zooms out to show more of Europe and Africa, with the dark gray boat convoy visible in the Mediterranean, then Europe is highlighted in dark blue."
+        },
+        {
+          "idx": 3,
+          "start": 13.0,
+          "end": 23.0,
+          "visual_description": "The map zooms back in on the Mediterranean, showing the dark gray boat flotilla, with white drone icons appearing around it. Red explosions then occur near the flotilla, damaging several boats and causing fires."
+        },
+        {
+          "idx": 4,
+          "start": 23.0,
+          "end": 32.0,
+          "visual_description": "The map view shifts to highlight Spain in orange, Italy in green, France in purple, the United Kingdom in red, and Ireland in light green, then zooms out showing Europe highlighted in blue and the flotilla in the distance."
+        },
+        {
+          "idx": 5,
+          "start": 32.0,
+          "end": 39.0,
+          "visual_description": "The map zooms in on the Gaza Strip, highlighted in red, then shifts to show the entire Mediterranean region with Gaza still marked."
+        },
+        {
+          "idx": 6,
+          "start": 39.0,
+          "end": 47.0,
+          "visual_description": "The map shows Spain highlighted in brown and Italy in dark green. Two gray warship icons appear, with dotted lines showing their paths from Spain and Italy, moving towards the dark gray flotilla in the eastern Mediterranean."
+        },
+        {
+          "idx": 7,
+          "start": 47.0,
+          "end": 59.0,
+          "visual_description": "The two gray warship icons continue to move closer to the flotilla, positioning themselves around it, as Gaza remains highlighted in red on the map."
+        }
+      ]
+    },
+    {
+      "video_id": "7313744657098247466",
+      "category": "Drama",
+      "file": "videos/7313744657098247466.mp4",
+      "duration": 7.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A man in military fatigues stands facing a woman in a pink jumpsuit. He holds her against a chain-link fence, making it appear as if she is floating off a white box she is standing on."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The man subtly lifts and lowers the woman, who gestures with her hands and smiles, acting out her 'teleportation.'"
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The man laughs as he performs one last lift and lower, while the woman looks at him with a smile."
+        }
+      ]
+    },
+    {
+      "video_id": "7272729337919442218",
+      "category": "Technology",
+      "file": "videos/7272729337919442218.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A close-up shot of a smartphone lying on a wooden desk next to an open laptop. The phone's screen displays multiple app notifications appearing and piling up. The screen then appears to bulge upwards under the pressure of the notifications."
+        },
+        {
+          "idx": 999,
+          "start": 3.0,
+          "end": 9.0,
+          "visual_description": "The man in the long-sleeve shirt removes the duffle bag from his shoulder and hands it to the shirtless man."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 9.0,
+          "visual_description": "The smartphone screen shatters, and the individual app notifications explode outwards, scattering like confetti across the wooden desk. Small, dark debris also flies into the air and settles around the phone. The phone itself remains on the desk with a black screen."
+        }
+      ]
+    },
+    {
+      "video_id": "7544168862896360726",
+      "category": "Singing & Dancing",
+      "file": "videos/7544168862896360726.mp4",
+      "duration": 60.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 12.0,
+          "visual_description": "A young woman with long blonde hair, wearing a white crop top and patterned shorts, dances in a room, moving her hips and arms. Another person is briefly seen behind her."
+        },
+        {
+          "idx": 2,
+          "start": 12.0,
+          "end": 24.0,
+          "visual_description": "A young woman with long dark hair, wearing a black crop top and black flared pants, dances in a classroom, bending down and moving her hips. Other students are visible in the background. Another person briefly joins her."
+        },
+        {
+          "idx": 3,
+          "start": 24.0,
+          "end": 36.0,
+          "visual_description": "A young woman with long dark hair, wearing a pink crop top and light pants, dances outdoors at night. She then changes into a black crop top and denim shorts, continuing to dance. Another person briefly interacts with her."
+        },
+        {
+          "idx": 4,
+          "start": 36.0,
+          "end": 49.0,
+          "visual_description": "A young woman with long dark hair, initially wearing a red crop top and black pants, dances in a living room. She then changes into a black t-shirt and plaid pants, continuing to dance. Another person briefly joins her from behind."
+        },
+        {
+          "idx": 5,
+          "start": 49.0,
+          "end": 61.0,
+          "visual_description": "Two young women dance together in a room. One with long blonde hair wears a white crop top and black shorts, and the other with long brown hair wears a light blue crop top and black shorts. They move their hips and arms, and one briefly wraps her arms around the other."
+        }
+      ]
+    },
+    {
+      "video_id": "7517433345198886174",
+      "category": "Family",
+      "file": "videos/7517433345198886174.mp4",
+      "duration": 7.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A woman with her hair in a messy bun is sitting on a gray couch, looking directly at the camera. She is wearing a light-colored tank top and has tattoos on her arms and chest."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "A baby is lying on a gray blanket, wrapped in a white and pink floral blanket. A hand with multiple rings and tattoos is gently resting on the baby's forehead. The baby appears to be sleeping."
+        }
+      ]
+    },
+    {
+      "video_id": "7494537544634338591",
+      "category": "Games",
+      "file": "videos/7494537544634338591.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young man in a gray hoodie stands in a room with white walls, looking down and then up with a subtle smile, his hand touching his chin."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 5.0,
+          "visual_description": "The young man continues to smile, now looking slightly to the side with his head tilted downwards, still in the same room."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 12.0,
+          "visual_description": "The young man is now wearing a gaming headset with a microphone, sitting at a desk in a dimly lit room with red and pink lighting. He appears intensely focused and excited, moving his hands vigorously as if playing a video game."
+        }
+      ]
+    },
+    {
+      "video_id": "7560597160157383957",
+      "category": "Food",
+      "file": "videos/7560597160157383957.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A shirtless man with dirt on his face is intensely eating a whole roasted bird. He holds the bird with both hands, taking large bites, and making exaggerated expressions, looking directly at the camera."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 15.0,
+          "visual_description": "A close-up shot of a man's mouth as he takes large, aggressive bites from a whole roasted bird, tearing off pieces of meat and chewing. The bird's skin is crispy and golden brown, exposing white meat as he eats."
+        }
+      ]
+    },
+    {
+      "video_id": "7268722882941963526",
+      "category": "Daily Life",
+      "file": "videos/7268722882941963526.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man is working on the roof of a house under construction. The drone view rises, showing the house and a clear sky with clouds."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "An aerial shot reveals the entire house under construction with one section of the roof already shingled black, and two workers on the un-shingled part. Surrounding houses and green fields are visible."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "A close-up from an aerial perspective shows one roofer using a hammer to secure a long black strip to the edge of the roof, with another worker higher up the roof."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "The roofer is seen from a close-up angle, skillfully placing and securing individual black shingles onto the roof using a nail gun."
+        },
+        {
+          "idx": 5,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "A slightly wider aerial view shows the roofer continuing to install shingles, with a significant portion of the roof now covered in black. The second worker is still visible higher up."
+        }
+      ]
+    },
+    {
+      "video_id": "7265792197235051781",
+      "category": "Education",
+      "file": "videos/7265792197235051781.mp4",
+      "duration": 48.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A woman in a white hijab and green pleated shirt sits on a sofa, gesturing with five fingers spread out, facing the camera."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "The woman points her index finger towards the camera as she talks. A cartoon thumbnail showing colorful block characters appears at the bottom of the screen."
+        },
+        {
+          "idx": 3,
+          "start": 11.0,
+          "end": 24.0,
+          "visual_description": "The woman holds up two fingers, then gestures with her hands. A cartoon thumbnail with block letters and characters spelling \"Alpha Blocks\" appears at the bottom."
+        },
+        {
+          "idx": 4,
+          "start": 24.0,
+          "end": 35.0,
+          "visual_description": "The woman holds up three fingers, then gestures with her hands. A cartoon thumbnail with colorful robot characters and a world map, titled \"Ask the Story Bots,\" appears at the bottom."
+        },
+        {
+          "idx": 5,
+          "start": 35.0,
+          "end": 44.0,
+          "visual_description": "The woman holds up four fingers, then gestures with her hands. A thumbnail of a smiling woman and an animated car within an egg titled \"Learn to Talk with Ms Rachel\" appears at the bottom."
+        },
+        {
+          "idx": 6,
+          "start": 44.0,
+          "end": 49.0,
+          "visual_description": "The woman holds up five fingers, then gestures with her hands. A thumbnail showing colorful puppet characters from Sesame Street appears at the bottom."
+        }
+      ]
+    },
+    {
+      "video_id": "7513687055709326622",
+      "category": "Lipsync",
+      "file": "videos/7513687055709326622.mp4",
+      "duration": 22.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A large glowing letter 'I' appears on a black, rain-streaked surface. It then transitions to display glowing phrases, first \"need you right now\" (with \"right now\" in pink neon), then \"once i leave\", and finally \"once i leave you, i'm strung out\" on the same background."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "The glowing words \"if i get you i'm slowly breaking down\" appear on a black, rain-streaked surface. The word \"slowly\" is highlighted in large pink neon letters."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "A close-up of the glowing word \"DOWN\" is shown on a rain-streaked surface. This transitions to display the phrases \"and oh it's hard to see you\" and \"but i wish you were right here\" on the same background. The word \"hard\" is highlighted in pink neon."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 15.0,
+          "visual_description": "The large glowing letters \"IT'S\" appear on a black, rain-streaked surface. This transitions to the glowing phrase \"hard to leave you when i get you everywhere\" on the same background."
+        },
+        {
+          "idx": 5,
+          "start": 15.0,
+          "end": 18.0,
+          "visual_description": "A large grey letter \"a\" appears on a black, rain-streaked surface. It is followed by the glowing words \"all this time i'm thinking we could never be a pair\", with \"TIME\" in pink neon and \"BE\" in large white letters."
+        },
+        {
+          "idx": 6,
+          "start": 18.0,
+          "end": 22.0,
+          "visual_description": "Vertically aligned glowing \"ohhh\" letters appear briefly on a black, rain-streaked surface. This transitions to the glowing words \"no i don't need you\" and \"but i miss you come here\", with \"DON'T\" in pink neon."
+        }
+      ]
+    },
+    {
+      "video_id": "7308066694805654826",
+      "category": "Fitness & Health",
+      "file": "videos/7308066694805654826.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A woman in a blue sports bra and grey sweatpants stands facing away from the camera in a gym, next to a barbell with weight plates."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The woman bends down towards the barbell placed on the floor, then stands up straight, still facing away from the camera."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "The woman repeatedly performs deadlifts, lifting the barbell from the floor to a standing position and then lowering it back down with controlled movements."
+        }
+      ]
+    },
+    {
+      "video_id": "7485884532609092910",
+      "category": "Outfit",
+      "file": "videos/7485884532609092910.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A woman wearing a voluminous gold off-the-shoulder ballgown with a fitted bodice and a full skirt stands, slightly swaying and smiling at the camera."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The woman in the gold ballgown turns slightly, showcasing the back of the corset-style bodice and the full skirt, smiling over her shoulder."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 7.0,
+          "visual_description": "The woman in the gold ballgown turns back to face forward, adjusts her sleeves, and smiles at the camera, swaying her voluminous skirt."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 73
+}

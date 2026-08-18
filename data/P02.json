@@ -1,0 +1,707 @@
+{
+  "participant": "P02",
+  "videos": [
+    {
+      "video_id": "7563613921874021662",
+      "category": "Comedy",
+      "file": "videos/7563613921874021662.mp4",
+      "duration": 61.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 17.0,
+          "visual_description": "Three men on stage behind a black barrier. They wear black t-shirts. The man in the middle points to himself, then waves, then points again. The man on the left laughs and points to himself. The man on the right also points to himself."
+        },
+        {
+          "idx": 2,
+          "start": 17.0,
+          "end": 27.0,
+          "visual_description": "Three men perform a synchronized dance routine. The man in the middle wears a wig and khaki pants, while the other two wear black t-shirts and dark pants. The man in the middle jumps and dances, while the other two crouch on the floor."
+        },
+        {
+          "idx": 3,
+          "start": 27.0,
+          "end": 42.0,
+          "visual_description": "Two men in black tank tops and shorts jump on mini trampolines with handles. One man lifts his trampoline over his head while jumping."
+        },
+        {
+          "idx": 4,
+          "start": 42.0,
+          "end": 54.0,
+          "visual_description": "Three men wear black tank tops and white tutus, performing ballet-like poses. One man falls to the ground and does a breakdance move."
+        },
+        {
+          "idx": 5,
+          "start": 54.0,
+          "end": 62.0,
+          "visual_description": "Two men on a stage with a red and green light backdrop. One man wearing a white outfit and sunglasses sings into a microphone, while the other man in a black t-shirt watches and reacts."
+        }
+      ]
+    },
+    {
+      "video_id": "7494757547899915542",
+      "category": "Family",
+      "file": "videos/7494757547899915542.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A toddler stands facing slightly left, wearing a brown zip-up hoodie, light-wash jeans, and white and black sneakers."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The toddler stands with his back to the camera, wearing a cream hoodie with black text on the back, black jeans with white stitching, and black sneakers. He is next to a wooden crib."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The toddler stands facing slightly left, wearing a brown and cream striped collared sweater with matching brown pants, and white and black sneakers."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 12.0,
+          "visual_description": "The toddler sits on a white textured sofa, wearing a white long-sleeved shirt, a cream cable-knit vest, beige corduroy pants, and brown buckle shoes."
+        },
+        {
+          "idx": 5,
+          "start": 12.0,
+          "end": 15.0,
+          "visual_description": "The toddler stands with his back to the camera, leaning on a wooden table, wearing a dark grey t-shirt, white shorts, and white and black sneakers with white socks."
+        }
+      ]
+    },
+    {
+      "video_id": "7537838200417488183",
+      "category": "Education",
+      "file": "videos/7537838200417488183.mp4",
+      "duration": 25.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A young woman with long brown hair, visibly upset and crying, sits at a table while dabbing under her eye with a pink makeup brush."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The woman continues crying, rubbing her nose with her hand before raising both hands in a gesture of despair."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The woman wipes her eyes with her palm, then resumes dabbing under her eye with the pink makeup brush while still crying."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The woman covers her face with both hands, then rubs her eyes with her knuckles, still crying."
+        },
+        {
+          "idx": 5,
+          "start": 10.0,
+          "end": 17.0,
+          "visual_description": "The woman looks up crying, then dabs her eye with the pink brush, places the brush near her mouth, and finally dabs her cheek with the brush."
+        },
+        {
+          "idx": 6,
+          "start": 17.0,
+          "end": 25.0,
+          "visual_description": "The woman looks down, shaking her head, then looks up and makes exasperated gestures with her hands before wiping her forehead and looking down again in despair."
+        }
+      ]
+    },
+    {
+      "video_id": "7563449221274225934",
+      "category": "Beauty Care",
+      "file": "videos/7563449221274225934.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A young woman with long dark hair smiles slightly at the camera, with the front section of her hair dyed light blue and styled to frame her face."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "A young woman with long dark brown and blonde highlighted hair looks directly at the camera with a neutral expression."
+        }
+      ]
+    },
+    {
+      "video_id": "7468809731793079560",
+      "category": "Technology",
+      "file": "videos/7468809731793079560.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 8.0,
+          "visual_description": "A black Vivo Y35 smartphone, seen from the back with a textured pattern and from the front displaying a screen with yellow and orange abstract shapes, is presented on a gray background. To the right, its specifications are listed."
+        },
+        {
+          "idx": 2,
+          "start": 8.0,
+          "end": 15.0,
+          "visual_description": "A black Xiaomi Poco F6 Pro smartphone is shown, displaying its textured back with four camera lenses and its front screen with a blue and yellow abstract wallpaper. To the right, its specifications are listed."
+        }
+      ]
+    },
+    {
+      "video_id": "7556379131185876238",
+      "category": "Society",
+      "file": "videos/7556379131185876238.mp4",
+      "duration": 71.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 10.0,
+          "visual_description": "A woman with long brown hair, wearing a red top and a gold necklace, sits and speaks. The White House is blurred in the background. On-screen text with a news headline is visible."
+        },
+        {
+          "idx": 2,
+          "start": 10.0,
+          "end": 18.0,
+          "visual_description": "A man in white religious attire and glasses speaks into multiple microphones. The Washington Post headline about the Pope's comments is displayed."
+        },
+        {
+          "idx": 3,
+          "start": 18.0,
+          "end": 30.0,
+          "visual_description": "A series of close-up shots of Pope Leo XIV in white and red religious attire, wearing glasses. He is seen smiling, with his hands clasped in prayer, and then waving."
+        },
+        {
+          "idx": 4,
+          "start": 30.0,
+          "end": 41.0,
+          "visual_description": "The woman with long brown hair, wearing a red top and a gold necklace, sits and speaks. The White House is blurred in the background."
+        },
+        {
+          "idx": 5,
+          "start": 41.0,
+          "end": 65.0,
+          "visual_description": "A man in white religious attire and glasses speaks into multiple microphones held by reporters. His hands gesture as he speaks."
+        },
+        {
+          "idx": 6,
+          "start": 65.0,
+          "end": 71.0,
+          "visual_description": "The woman with long brown hair, wearing a red top and a gold necklace, sits and speaks. The White House is blurred in the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7513282684664368430",
+      "category": "Animals",
+      "file": "videos/7513282684664368430.mp4",
+      "duration": 61.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A close-up view of a small tabby kitten with large, round dark eyes looking directly at the camera. It has a white chest and paws."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 11.0,
+          "visual_description": "A person holds a small white kitten on their shoulder. The person kisses the kitten on its head. The kitten then turns its head to the side."
+        },
+        {
+          "idx": 3,
+          "start": 11.0,
+          "end": 18.0,
+          "visual_description": "A close-up view of a small grey tabby kitten with blue eyes, sitting on a textured surface. The kitten is looking around and occasionally licks its nose."
+        },
+        {
+          "idx": 4,
+          "start": 18.0,
+          "end": 27.0,
+          "visual_description": "A person holds a small orange and white kitten close to their chest. The kitten is vocalizing loudly. The person looks at and talks to the kitten."
+        },
+        {
+          "idx": 5,
+          "start": 27.0,
+          "end": 34.0,
+          "visual_description": "A small black kitten stands on a desk next to a computer mouse. It bats at the mouse with its paw, then stretches out and looks towards the camera."
+        },
+        {
+          "idx": 6,
+          "start": 34.0,
+          "end": 53.0,
+          "visual_description": "A close-up view of a calico kitten sitting on a soft, brown patterned blanket. The kitten looks directly at the camera."
+        },
+        {
+          "idx": 7,
+          "start": 53.0,
+          "end": 60.0,
+          "visual_description": "A black and white kitten walks on a wooden floor towards the camera, stops, and meows with its mouth wide open, looking intensely."
+        }
+      ]
+    },
+    {
+      "video_id": "7306999776921357601",
+      "category": "Singing & Dancing",
+      "file": "videos/7306999776921357601.mp4",
+      "duration": 53.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 17.0,
+          "visual_description": "A painting depicts a woman with brown hair, dressed in a light-colored gown and apron, standing in a lush green field filled with various wildflowers. She is seen in profile, looking towards the right side of the frame, with her back mostly facing the viewer. The background features dense green foliage and trees under soft, diffused light."
+        },
+        {
+          "idx": 2,
+          "start": 17.0,
+          "end": 54.0,
+          "visual_description": "A painting of a serene landscape at sunset. The scene features a vast green field with trees and rolling hills in the distance under a warm, cloudy sky with hues of orange and yellow. Small white flowers are scattered in the foreground."
+        }
+      ]
+    },
+    {
+      "video_id": "7492668208265170207",
+      "category": "Outfit",
+      "file": "videos/7492668208265170207.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young woman wearing a patterned robe holds up a light blue satin dress with a large bow on the back, displaying it to the camera."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "The woman quickly rotates the light blue satin dress she is holding."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "The woman is now wearing the light blue satin dress and smiles at the camera before turning to show the large bow on the back."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The woman turns back to face the camera, still smiling while wearing the light blue satin dress."
+        },
+        {
+          "idx": 5,
+          "start": 11.0,
+          "end": 13.0,
+          "visual_description": "The woman leans in closer to the camera, smiling, showcasing her face and the neckline of the light blue dress."
+        }
+      ]
+    },
+    {
+      "video_id": "7566546616195484950",
+      "category": "Lipsync",
+      "file": "videos/7566546616195484950.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A black background with a gray illustration of AirPods and the text \"USE EARPHONES FOR THE BEST EXPERIENCE\"."
+        },
+        {
+          "idx": 999,
+          "start": 2.0,
+          "end": 15.0,
+          "visual_description": "The woman with braided hair is sitting cross-legged on a brown leather couch, holding a red microphone. She wears a black tank top and jeans. A record player and plants are in the background."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 15.0,
+          "visual_description": "A dark purple background with a shadowy figure and a glowing, animated logo in the center. The logo, featuring a shield and crown, pulsates with purple light."
+        },
+        {
+          "idx": 3,
+          "start": 15.0,
+          "end": 23.0,
+          "visual_description": "The background shifts to a dark red, smoky hue, with the shadowy figure remaining. The central logo now glows with red light, continuing to pulsate to the rhythm of the music."
+        }
+      ]
+    },
+    {
+      "video_id": "7556320902208703766",
+      "category": "Anime & Comics",
+      "file": "videos/7556320902208703766.mp4",
+      "duration": 29.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young girl in a pink outfit with a pink backpack stands on the sidewalk as a boy boards a yellow school bus, which then drives away, leaving her behind."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 8.0,
+          "visual_description": "The young girl is now riding a pink bicycle with training wheels on the street, wearing the same pink outfit and backpack."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The girl continues to ride her bicycle as a yellow convertible car passes her, with a woman driving and a boy looking out from the back seat, both smiling."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "The girl rides her pink bicycle with a determined expression on her face."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 19.0,
+          "visual_description": "The girl sits on her bicycle in front of the school building, looking sad, as a woman (teacher) talks to her, then bends down and takes her bicycle away."
+        },
+        {
+          "idx": 6,
+          "start": 19.0,
+          "end": 24.0,
+          "visual_description": "The girl is sitting alone on the steps outside the school, looking sad, while other children walk away in the background."
+        },
+        {
+          "idx": 7,
+          "start": 24.0,
+          "end": 29.0,
+          "visual_description": "Inside a living room with a sunset visible through a window, a man sits on a couch while a woman stands, talking to him with a table full of food in front of them. The man then stands up."
+        }
+      ]
+    },
+    {
+      "video_id": "7559686316292656406",
+      "category": "Relationship",
+      "file": "videos/7559686316292656406.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A couple splashes and walks through the ocean waves at sunset, with a lighted pier in the background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "A couple plays with a ball on a path covered with yellow leaves in a park at night, illuminated by a street lamp."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "A couple stands with their backs to the camera, looking at a brightly lit carousel at night."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 12.0,
+          "visual_description": "A couple is silhouetted as they stand in front of a large aquarium tank, watching fish swim."
+        },
+        {
+          "idx": 5,
+          "start": 12.0,
+          "end": 16.0,
+          "visual_description": "A couple cuddles in a hammock outdoors at night, with string lights hanging overhead."
+        },
+        {
+          "idx": 6,
+          "start": 16.0,
+          "end": 23.0,
+          "visual_description": "A couple runs hand-in-hand along the edge of the ocean on a beach at sunset, with waves gently washing ashore."
+        }
+      ]
+    },
+    {
+      "video_id": "7054417518274039086",
+      "category": "Shows",
+      "file": "videos/7054417518274039086.mp4",
+      "duration": 63.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 19.0,
+          "visual_description": "A young woman with long brown hair and a brown hoodie is looking directly at the camera and talking. A partial list of text is visible behind her."
+        },
+        {
+          "idx": 2,
+          "start": 19.0,
+          "end": 63.0,
+          "visual_description": "The young woman continues talking, with a complete list of 14 recommended shows titled \"Shows you guys recommended\" displayed on the left side of the screen. Her upper body is visible on the right, gesturing as she speaks."
+        }
+      ]
+    },
+    {
+      "video_id": "7501038607067548936",
+      "category": "Cars",
+      "file": "videos/7501038607067548936.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "Two pink luxury cars, a McLaren and a Porsche, drive side-by-side on a multilane road as the camera moves alongside them, with tall buildings in the background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 8.0,
+          "visual_description": "A pink Porsche drives forward on a highway, followed by a pink McLaren, against a backdrop of tall city buildings and an overpass, with the camera positioned slightly ahead."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 11.0,
+          "visual_description": "Five luxury cars, including a pink McLaren and a pink Porsche, are parked in a row on a rooftop parking lot with a city skyline in the background, as the camera pans slowly to the right."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 14.0,
+          "visual_description": "A close-up, low-angle shot captures the front of a pink McLaren parked alongside other luxury cars, with a city skyline in the background, as the camera slowly pans up and to the right."
+        }
+      ]
+    },
+    {
+      "video_id": "7449426382712474902",
+      "category": "Fitness & Health",
+      "file": "videos/7449426382712474902.mp4",
+      "duration": 60.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 8.0,
+          "visual_description": "A woman with blonde hair tied in a ponytail, wearing a dark grey short-sleeved top and dark blue shorts, walks towards the right side of the screen, then turns back towards a barbell loaded with weights in a gym."
+        },
+        {
+          "idx": 2,
+          "start": 8.0,
+          "end": 19.0,
+          "visual_description": "The woman performs hip thrusts with a barbell. She is lying with her upper back on a bench, pushing a heavily loaded barbell upwards with her hips."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 32.0,
+          "visual_description": "The woman performs Romanian Deadlifts (RDLs) with a barbell. She is standing, holding the barbell, and bending at her hips while keeping her back straight, lowering the barbell towards the floor, then raising it back up."
+        },
+        {
+          "idx": 4,
+          "start": 32.0,
+          "end": 40.0,
+          "visual_description": "The woman performs Bulgarian Split Squats using a squat rack and a bench. She places one foot on the bench behind her and holds a barbell on her upper back, then squats down, lowering her hips towards the floor."
+        },
+        {
+          "idx": 5,
+          "start": 40.0,
+          "end": 49.0,
+          "visual_description": "The woman performs cable kickbacks. She is standing next to a cable machine, holding onto it for support, and attaches an ankle strap to her right foot, then kicks her leg backward against the resistance of the cable. She then swaps to her left leg."
+        },
+        {
+          "idx": 6,
+          "start": 49.0,
+          "end": 59.0,
+          "visual_description": "The woman performs leg extensions on a machine. She is seated on the machine, with her lower legs beneath the padded lever, and extends her legs upwards against the resistance."
+        }
+      ]
+    },
+    {
+      "video_id": "7535451158316338463",
+      "category": "Drama",
+      "file": "videos/7535451158316338463.mp4",
+      "duration": 104.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 23.0,
+          "visual_description": "A close-up shot of a person with dark skin and braided hair looking down and speaking. The top of their head and forehead are visible, along with their eyes looking downwards. In the background, there is a dark wall with a black and white tapestry featuring cartoon-like characters with red accents."
+        },
+        {
+          "idx": 2,
+          "start": 23.0,
+          "end": 58.0,
+          "visual_description": "The person continues to look down, occasionally blinking. Their braided hair frames their face, and the background tapestry with cartoon characters remains visible."
+        },
+        {
+          "idx": 3,
+          "start": 58.0,
+          "end": 104.0,
+          "visual_description": "The person's eyes shift slightly from looking down to glancing upwards, then back down again. The braided hair and background remain consistent."
+        }
+      ]
+    },
+    {
+      "video_id": "7437532333311397153",
+      "category": "Food",
+      "file": "videos/7437532333311397153.mp4",
+      "duration": 16.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young woman in a white shirt is focused on pulling a long strand of cheese from a bowl of food, looking downwards and smiling, with a yellow measurement stand behind her."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The woman continues to pull the cheese, extending it significantly upwards along the yellow measurement stand, looking up at the cheese with a wide smile."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "The woman pulls the cheese even higher, almost reaching the top of the measurement stand, laughing excitedly as she focuses on the cheese."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "The woman fully extends her arm, pulling the cheese well past the top of the measurement stand, maintaining a wide, happy smile and looking at the cheese."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 15.0,
+          "visual_description": "The woman holds the extended cheese high with both hands, now looking towards the camera and laughing, while a second woman in a red shirt stands behind her, smiling and observing the cheese pull."
+        }
+      ]
+    },
+    {
+      "video_id": "7563273150042000670",
+      "category": "Daily Life",
+      "file": "videos/7563273150042000670.mp4",
+      "duration": 31.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A person's hand places a smartphone horizontally into a black foldable stand on a white textured surface. The hand then pulls up a transparent screen from the stand."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 15.0,
+          "visual_description": "The smartphone, now displaying a football game, is behind the pulled-up transparent screen, which magnifies the image. A hand then pushes the transparent screen down, removes the phone, and places it back, repeating the action of pulling the screen up and down."
+        },
+        {
+          "idx": 3,
+          "start": 15.0,
+          "end": 23.0,
+          "visual_description": "The scene changes slightly, but the device is still on the table. A person's hand places a smartphone displaying an MMA fight into the stand, then pulls up the transparent magnifying screen. The hand then removes the phone, pushes the screen down, and replaces the phone, repeating the pulling up and down action of the screen."
+        },
+        {
+          "idx": 4,
+          "start": 23.0,
+          "end": 27.0,
+          "visual_description": "A person's hands hold the black foldable device from the back, then open it to reveal the transparent magnifying screen, which magnifies a pink illuminated keyboard in the background."
+        },
+        {
+          "idx": 5,
+          "start": 27.0,
+          "end": 31.0,
+          "visual_description": "The device is back on the white table, with the smartphone displaying the MMA fight behind the pulled-up magnifying screen. A glowing orange finger icon appears at the bottom left of the screen, pointing downwards."
+        }
+      ]
+    },
+    {
+      "video_id": "7556686413161336095",
+      "category": "Sports",
+      "file": "videos/7556686413161336095.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A high-angle shot shows several youth football players in yellow and green uniforms with helmets standing on a green field. Player number 15 is prominent in the foreground, facing away from the camera."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 6.0,
+          "visual_description": "The camera pulls back to a wider shot of the football field. Players in yellow and green uniforms are lined up and begin to move as the play starts."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "A player in a yellow and green jersey, number 15, carries the football and runs down the field, evading a defender in a red jersey who falls to the ground."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 13.0,
+          "visual_description": "Player number 15 continues his run down the field, crossing the goal line into the endzone, and jumps in celebration while another red-jersey player chases him."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 17.0,
+          "visual_description": "Player number 15 continues to run deeper into the endzone, raising his arm in celebration. Teammates in yellow and green jerseys start running towards him to join the celebration."
+        },
+        {
+          "idx": 6,
+          "start": 17.0,
+          "end": 23.0,
+          "visual_description": "A group of players in yellow and green jerseys gather in the endzone, celebrating their touchdown with high-fives and embraces."
+        }
+      ]
+    },
+    {
+      "video_id": "7385557315920923946",
+      "category": "Games",
+      "file": "videos/7385557315920923946.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "The camera shows a digital game, presenting a small, simple room built within a cave or mountain in Minecraft. The room contains a red bed, a couple of wooden chests, and a furnace."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 11.0,
+          "visual_description": "The view shifts to an expansive, highly developed Minecraft world seen from an aerial perspective. The landscape features numerous floating islands, towering structures, and detailed buildings, showing a large-scale construction project. The camera slowly pans across the vast and intricate game environment."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 90
+}

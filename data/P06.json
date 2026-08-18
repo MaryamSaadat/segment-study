@@ -1,0 +1,695 @@
+{
+  "participant": "P06",
+  "videos": [
+    {
+      "video_id": "7450226713868553518",
+      "category": "Sports",
+      "file": "videos/7450226713868553518.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A group of male athletes in track and field attire are crouched at the starting line on a black track, preparing for a race. Several other people are standing around on the track and grass field."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 13.0,
+          "visual_description": "The male athletes explode from their starting positions and sprint down the black track, their bodies leaning forward in an initial burst of speed. Spectators and other individuals are visible in the background on the green field."
+        }
+      ]
+    },
+    {
+      "video_id": "7065853490329029934",
+      "category": "Singing & Dancing",
+      "file": "videos/7065853490329029934.mp4",
+      "duration": 17.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A woman with dark hair, wearing a loose grey long-sleeved shirt and black knee-high lace-up boots, walks across a stage. Confetti falls around her, and bright spotlights illuminate her from above. The audience, holding glow sticks, is visible in the background. She then stops and sits down on a raised platform on the stage."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The woman is now sitting on the edge of a raised platform on the stage, holding a microphone with both hands near her chin. She looks out at the audience, smiling slightly. Her legs are bent, and her boots are visible."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 17.0,
+          "visual_description": "Another woman with long dark hair, wearing a white t-shirt and shorts, approaches the sitting woman from behind. She playfully jumps onto the first woman's back, giving her a piggyback ride. Both women smile and pose for the audience, with the second woman holding a red microphone."
+        }
+      ]
+    },
+    {
+      "video_id": "7402767483335134495",
+      "category": "Outfit",
+      "file": "videos/7402767483335134495.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A woman stands in a bedroom, wearing a white long-sleeve top, grey wide-leg sweatpants, and a black backpack. She poses with her hands on her hips."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The woman changes into a white zip-up hoodie and matching white sweatpants. She stands with her hands in the hoodie pockets, swaying slightly."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 6.0,
+          "visual_description": "The woman is now wearing an oversized pink hoodie and black biker shorts. She stands with her arms crossed, smiling at the camera."
+        },
+        {
+          "idx": 4,
+          "start": 6.0,
+          "end": 8.0,
+          "visual_description": "The woman changes into a white long-sleeve crop top and pink and white striped boxer shorts. She poses with her arms crossed over her chest."
+        }
+      ]
+    },
+    {
+      "video_id": "7083288031276453162",
+      "category": "Drama",
+      "file": "videos/7083288031276453162.mp4",
+      "duration": 49.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A young man with dark hair, wearing a plaid shirt over a beige t-shirt, stands in an indoor setting. He initially looks slightly downcast, then shifts his gaze upwards and smiles faintly as a voice speaks to him."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The young man looks directly at the camera with a serious, determined expression."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "The young man looks up, his eyes widening in surprise, then brings his gaze back down with a confused expression as if questioning something."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 19.0,
+          "visual_description": "The young man looks at the camera, then to his left, maintaining a surprised but responsive expression as a voice speaks off-screen. He then starts to walk away."
+        },
+        {
+          "idx": 5,
+          "start": 19.0,
+          "end": 25.0,
+          "visual_description": "The young man briefly looks frustrated, then slightly surprised and thoughtful as a voice yells off-screen."
+        },
+        {
+          "idx": 6,
+          "start": 25.0,
+          "end": 49.0,
+          "visual_description": "The young man looks up in thought, then directly at the camera, expressing confusion and curiosity. He then looks around as if hearing multiple voices."
+        }
+      ]
+    },
+    {
+      "video_id": "7371845013598227755",
+      "category": "Shows",
+      "file": "videos/7371845013598227755.mp4",
+      "duration": 35.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A person sits on a park bench with their back to the camera, looking out over a body of water towards a distant city skyline filled with skyscrapers under a clear sky."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "A person sits on a park bench with their back to the camera, looking out over a body of water towards a distant city skyline filled with skyscrapers under a clear sky."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "A person sits on a park bench with their back to the camera, looking out over a body of water towards a distant city skyline filled with skyscrapers under a clear sky."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "A person sits on a park bench with their back to the camera, looking out over a body of water towards a distant city skyline filled with skyscrapers under a clear sky."
+        },
+        {
+          "idx": 5,
+          "start": 10.0,
+          "end": 16.0,
+          "visual_description": "A person sits on a park bench with their back to the camera, looking out over a body of water towards a distant city skyline filled with skyscrapers under a clear sky."
+        },
+        {
+          "idx": 6,
+          "start": 16.0,
+          "end": 18.0,
+          "visual_description": "A person sits on a park bench with their back to the camera, looking out over a body of water towards a distant city skyline filled with skyscrapers under a clear sky."
+        },
+        {
+          "idx": 7,
+          "start": 18.0,
+          "end": 36.0,
+          "visual_description": "A person remains seated on a park bench, their back to the camera, observing the distant city skyscrapers and the calm water in front of them, under a clear blue sky."
+        }
+      ]
+    },
+    {
+      "video_id": "7308320179421760801",
+      "category": "Beauty Care",
+      "file": "videos/7308320179421760801.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A close-up shot of the lower right side of a person's face, revealing numerous red acne spots and inflammation across the cheek and jawline."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "A hand holds a white dropper bottle labeled 'The Ordinary. Niacinamide 10% + Zinc 1%' against a white textured background."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "A hand holds a white and blue tube labeled 'LA ROCHE-POSAY EFFACLAR DUO + M' against a white textured background."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 13.0,
+          "visual_description": "A hand holds a clear pump bottle labeled 'COSRX Advanced Snail 96 Mucin Power Essence' against a white textured background."
+        }
+      ]
+    },
+    {
+      "video_id": "7432102230745976095",
+      "category": "Family",
+      "file": "videos/7432102230745976095.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A child wearing a Woody costume and a watermelon hat is first seen sitting inside a yellow tunnel on a playground. The child then stands up, walks, and crawls towards the camera."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "The child, dressed as Woody with a watermelon hat, sits at the top of a blue slide and slides down to the ground."
+        }
+      ]
+    },
+    {
+      "video_id": "7096065601554091266",
+      "category": "Daily Life",
+      "file": "videos/7096065601554091266.mp4",
+      "duration": 6.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A man in a white shirt stands in a room, smiling and making hand gestures."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "A man in a graduation gown walks onto a stage and receives a diploma from another man."
+        }
+      ]
+    },
+    {
+      "video_id": "7542151695338540290",
+      "category": "Technology",
+      "file": "videos/7542151695338540290.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A hand repeatedly presses the backspace key on a black mechanical keyboard. On-screen text above shows letters disappearing one by one from \"Delete letter by letter\"."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "A hand presses the Ctrl key and the backspace key simultaneously and repeatedly on the black mechanical keyboard. On-screen text above shows words disappearing one by one from \"Delete word by word\"."
+        }
+      ]
+    },
+    {
+      "video_id": "7130341000479853870",
+      "category": "Fitness & Health",
+      "file": "videos/7130341000479853870.mp4",
+      "duration": 24.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A man wearing a light-colored long-sleeve shirt and black pants walks away from the camera, carrying a black duffle bag on his shoulder. He then turns to face another shirtless man in gray shorts who has appeared to his left."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The man in the long-sleeve shirt removes the duffle bag from his shoulder and hands it to the shirtless man."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 11.0,
+          "visual_description": "The man who was wearing the long-sleeve shirt is now shirtless, wearing gray shorts, and stands in the center of the room, looking down as if preparing to start an exercise."
+        },
+        {
+          "idx": 999,
+          "start": 11.0,
+          "end": 15.0,
+          "visual_description": "An aerial shot reveals the entire house under construction with one section of the roof already shingled black, and two workers on the un-shingled part. Surrounding houses and green fields are visible."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 15.0,
+          "visual_description": "The man transitions from a standing position to a plank position, supporting himself on his forearms, then pushes up onto his hands to hold a high plank."
+        },
+        {
+          "idx": 5,
+          "start": 15.0,
+          "end": 17.0,
+          "visual_description": "From the high plank position, the man lifts one hand and places it on his chest, holding a single-arm plank."
+        },
+        {
+          "idx": 6,
+          "start": 17.0,
+          "end": 19.0,
+          "visual_description": "The man performs a hand release push-up, lowering his body to the floor, lifting his hands, then pushing back up."
+        },
+        {
+          "idx": 7,
+          "start": 19.0,
+          "end": 23.0,
+          "visual_description": "The man lies face down on the floor, then lifts his chest, arms, and legs simultaneously in a superman exercise."
+        }
+      ]
+    },
+    {
+      "video_id": "7465908653984484654",
+      "category": "Society",
+      "file": "videos/7465908653984484654.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A man with a mustache and dark hair walks on a paved path, holding papers. He smiles at the camera and then holds up a small American flag alongside the papers."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The man stands in front of a building with an American flag flying on a pole, holding papers and looking at the camera with a smile."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The man, now joined by a woman, stands in front of a building with a \"U.S. Citizenship & Immigration Services\" sign. Both are holding small American flags and papers, smiling at the camera."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 13.0,
+          "visual_description": "The man with the mustache stands next to a younger man, both smiling and holding the papers and flag, with the brick building and flagpole in the background."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 16.0,
+          "visual_description": "A group of five people, including the man with the mustache, stands together in front of the building, all smiling and holding the papers and flags."
+        }
+      ]
+    },
+    {
+      "video_id": "7475109994778643758",
+      "category": "Lipsync",
+      "file": "videos/7475109994778643758.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young woman with blonde hair and glasses, wearing a brown sweatshirt, looks thoughtfully to the left before turning to face the camera directly, widening her eyes and smiling slightly while resting her chin on her hand."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 5.0,
+          "visual_description": "The woman quickly brings her hand up to cover her mouth, appearing to suppress a laugh as the camera zooms in closely on her face."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 7.0,
+          "visual_description": "The camera zooms out slightly as the woman removes her hand from her mouth, revealing her smiling face. A finger briefly enters the frame from the bottom right."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The woman points downwards with her thumb, then rapidly brings her hand back to cover her mouth, again appearing to laugh with wide eyes."
+        }
+      ]
+    },
+    {
+      "video_id": "7524786551390260502",
+      "category": "Cars",
+      "file": "videos/7524786551390260502.mp4",
+      "duration": 21.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A mechanic wearing a black cap and orange gloves holds a drill-like tool in his left hand while looking into the open engine bay of a white car. He uses his right hand to touch a component near the front of the engine."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "The mechanic continues to hold the tool in his left hand and uses his right hand to maneuver an object within the engine compartment, maintaining a focused gaze."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 16.0,
+          "visual_description": "The mechanic briefly looks down, then lifts the tool slightly while peering into the engine bay. He then moves the tool away from the engine before bringing it back to resume work."
+        },
+        {
+          "idx": 4,
+          "start": 16.0,
+          "end": 20.0,
+          "visual_description": "The mechanic uses his right hand to adjust something inside the engine compartment and then takes a step back from the car."
+        }
+      ]
+    },
+    {
+      "video_id": "7446476110679805214",
+      "category": "Food",
+      "file": "videos/7446476110679805214.mp4",
+      "duration": 34.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A person holds a golden-brown wrap, cutting it in half to reveal a creamy chicken and vegetable filling. Several other wraps are visible in a glass baking dish in the background."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "A person adds sliced raw chicken to a white pan on a stovetop and then sprinkles seasoning over it."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 11.0,
+          "visual_description": "A block of butter melts in a black pan. Sliced mushrooms are added to the pan, followed by chopped onions from a wooden cutting board."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 16.0,
+          "visual_description": "To the saut\u00e9ed mushrooms and onions in the pan, a spoon adds dollops of mayonnaise, followed by a pour of red pasta sauce from a jar, and then a squeeze of sriracha. The ingredients are then stirred together to form a creamy orange sauce."
+        },
+        {
+          "idx": 5,
+          "start": 16.0,
+          "end": 22.0,
+          "visual_description": "Cooked chicken is added from a white pan into the pan containing the creamy mushroom and onion sauce. Fresh spinach is then added from a wooden cutting board and stirred into the mixture, followed by slices of white cheese placed on top."
+        },
+        {
+          "idx": 6,
+          "start": 22.0,
+          "end": 29.0,
+          "visual_description": "A large tortilla is placed on a wooden cutting board. Tongs place a generous amount of the creamy chicken and vegetable filling onto the center of the tortilla. Hands then carefully fold and roll the tortilla to create a tightly wrapped burrito."
+        },
+        {
+          "idx": 7,
+          "start": 29.0,
+          "end": 34.0,
+          "visual_description": "Several assembled wraps are seen cooking and browning on a black griddle on a stovetop. A hand then cuts one of the finished, golden-brown wraps in half, showcasing its rich, creamy filling, similar to the video's opening."
+        }
+      ]
+    },
+    {
+      "video_id": "7479491833802820907",
+      "category": "Comedy",
+      "file": "videos/7479491833802820907.mp4",
+      "duration": 39.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A man with a fake pregnant belly, wearing a blue baseball cap and white tank top, opens a white door while holding a McDonald's paper bag."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "A man, dressed in a black mechanic's jumpsuit and a baseball cap, opens a white door while holding a pair of white New Balance sneakers."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 13.0,
+          "visual_description": "A man in a white and blue checkered button-up shirt and dark pants, with a headset on, opens a white door and then holds up a white iPhone box, before adjusting his headset."
+        },
+        {
+          "idx": 4,
+          "start": 13.0,
+          "end": 16.0,
+          "visual_description": "A man wearing a white lab coat over green scrubs, with a stethoscope around his neck, opens a white door."
+        },
+        {
+          "idx": 5,
+          "start": 16.0,
+          "end": 23.0,
+          "visual_description": "A man in a cream-colored \"Off-White\" sweater and white collared shirt, opens a white door while holding car keys."
+        },
+        {
+          "idx": 6,
+          "start": 23.0,
+          "end": 29.0,
+          "visual_description": "A man with glasses, wearing a black turtleneck and jeans, opens a white door and then holds up a framed abstract painting."
+        },
+        {
+          "idx": 7,
+          "start": 29.0,
+          "end": 39.0,
+          "visual_description": "A man in a black hooded robe emerges from a doorway that is lit with purple and red lights."
+        }
+      ]
+    },
+    {
+      "video_id": "7539286067497700638",
+      "category": "Education",
+      "file": "videos/7539286067497700638.mp4",
+      "duration": 41.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A woman speaking to the camera while outdoors under a cloudy sky, pointing her finger."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 16.0,
+          "visual_description": "The woman's face is in the bottom right corner of the screen, pointing at a list of \"Pending earnings\" with dates and amounts."
+        },
+        {
+          "idx": 3,
+          "start": 16.0,
+          "end": 29.0,
+          "visual_description": "The woman gestures at a screen displaying earnings, explaining how she maximizes her earnings using multiple accounts."
+        },
+        {
+          "idx": 4,
+          "start": 29.0,
+          "end": 35.0,
+          "visual_description": "The woman points her finger, explaining how to get started using an app with a code."
+        },
+        {
+          "idx": 5,
+          "start": 35.0,
+          "end": 42.0,
+          "visual_description": "The woman looks at the camera, offering help with the app."
+        }
+      ]
+    },
+    {
+      "video_id": "7070661180750187777",
+      "category": "Animals",
+      "file": "videos/7070661180750187777.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A woman in a white shirt stands in front of a breaching whale, pointing her right index finger upwards."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "A woman in a white shirt stands with her hands raised in front of a vibrant coral reef teeming with colorful fish."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 7.0,
+          "visual_description": "A woman in a white shirt, positioned over a close-up of a furry bandicoot in tall grass, forms a heart shape with her hands and then opens them."
+        }
+      ]
+    },
+    {
+      "video_id": "7530027928776641848",
+      "category": "Relationship",
+      "file": "videos/7530027928776641848.mp4",
+      "duration": 20.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A red rose with glowing, ethereal fairy wings emerges from ripples in water, surrounded by an arch of red roses and falling petals, with water streaming down from above."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "A single pink rose stands centered in a pool of water, surrounded by floating red roses and petals, with a large, distant pink waterfall flowing behind it."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "A pink rose sits atop a small, ornate stone fountain, which is surrounded by red roses. Sunlight streams brightly through trees in the background."
+        },
+        {
+          "idx": 4,
+          "start": 15.0,
+          "end": 20.0,
+          "visual_description": "A single pink rose with a green stem stands in a calm pool of water, surrounded by ripples and several floating red roses and petals, with a powerful blue waterfall in the distance."
+        }
+      ]
+    },
+    {
+      "video_id": "7550694981653040406",
+      "category": "Anime & Comics",
+      "file": "videos/7550694981653040406.mp4",
+      "duration": 88.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 17.0,
+          "visual_description": "A mobile screen displays a list of various comic titles. The top section shows app navigation for \"Summary\", \"List\", \"Comment\", \"Search\", and \"Filter\". The visible part of the list initially displays titles like \"Ultimate Shut-in\", \"I Awoke as a God After Auto Batt...\", and then scrolls down to reveal \"The Infinite Mage\", \"I Am the Fated Villain\", \"I Adopted a Villainous Dad\", \"ORV\", \"Monster Pet Evolution\", \"Eleceed\", \"A Beginner With the Mightiest Ac...\", \"I'm Not That Kind of Talent\", \"The Art of Reincarnation\", \"The Tutorial Is Too Tough!\". Each title includes reading progress and a rating."
+        },
+        {
+          "idx": 2,
+          "start": 17.0,
+          "end": 34.0,
+          "visual_description": "The screen continues scrolling down the list of comic titles. Titles such as \"Helmut: The Forsaken Child\", \"Maryoku Zero Dakedo Butsuri M...\", \"My Dragon System\", \"Goblin's Night\", \"The Player Who Can't Level Up\", \"The Devil Never Cries\", \"Rebirth Of The Ultimate Master\", \"I Got The Weakest Class, Dragon...\", \"Enrolling in the Transcendent Ac...\", \"Necromancer, the Ultimate Scour...\", \"I Determine My Own Destiny\", \"Revenge of the Baskerville Blood...\", \"After Ten Millennia in Hell\", \"Reincarnation of the Hero Party's...\", \"My Reluctant Journey into Forbid...\", \"The Legendary Spearman Returns\", \"The First Ancestor In History\", \"One in Seven Billion Irregular\", \"Academy's Genius Swordmaster\", \"Martial Peak\" are seen. Each entry displays reading progress and a rating."
+        },
+        {
+          "idx": 3,
+          "start": 34.0,
+          "end": 51.0,
+          "visual_description": "The mobile screen keeps scrolling down, presenting more comic titles. These include \"Log into the Future\", \"Necromancer Academy and the...\", \"Dragonslayer's Class Regression\", \"The Jobless Guy Who Has Come...\", \"The Greatest Estate Developer\", \"Margrave's Bastard Son was The...\", \"The Max Level Hero Strikes Back\", \"Villains Are Destined to Die\", \"I'm the Max-Level Newbie\", \"Second Life Ranker\", \"Nano Machine\", \"My Father Is the Enemy of My Pa...\", \"Return of the Mad Demon\", \"My School Life Pretending To Be ...\", \"Am I Actually the Strongest?\", \"The Apothecary Diaries\", \"The Grand Mudang Saga\", \"When Am I Invincible\", \"The Legendary Assassin Reincar...\", \"Release That Witch\", \"Devil Returns to School Days\", \"My Daughter Is the Final Boss\", \"Lord of Catastrophe\". Each comic has its reading progress and a rating displayed."
+        },
+        {
+          "idx": 4,
+          "start": 51.0,
+          "end": 69.0,
+          "visual_description": "The screen scrolls further down the reading list. Titles like \"The Duke's Daughter Is Going on ...\", \"Rise From the Rubble\", \"The Second Coming of Gluttony\", \"The Devil Butler\", \"I Became the Male Lead's Adopt...\", \"My Numbered Days of Happiness\", \"The Reincarnated Assassin Is a ...\", \"It's My Destiny to Be Hero's Savior\", \"The Reincarnation of the Great M...\", \"Let Me Kidnap the Male Lead!\", \"Surviving as the Devil's Child\", \"The Beginning After the End\", \"Reborn as the Overpowered Geni...\", \"The Lazy Lord Masters the Sword\", \"66,666 Years: Advent of the Dark ...\", \"Demon King of the Royal Class\", \"Solo Leveling\", \"Father, I Don't Want This Marriage!\", \"The Return of the 8th Class Mage\", \"One Day, I Became a Princess\", \"Mythic Item Obtained\", \"The Player Hides His Past\", \"Reaper of the Drifting Moon\", \"Top Tier Providence\", \"The Skeleton Soldier Failed to De...\", \"Dungeon Architect\", \"The Death-Returning Demon King...\", \"Level Up with the Gods\", \"Otherworldly Sword King's Surviv...\", \"A Flame Reborn\" are revealed. Each entry shows current reading progress and a rating."
+        },
+        {
+          "idx": 5,
+          "start": 69.0,
+          "end": 88.0,
+          "visual_description": "The mobile screen reaches the end of the reading list after continuous scrolling. The final visible titles include \"Bad Born Blood\", \"I Came Back as a Martial Genius\", \"The Novel's Extra\", \"Starting Over as a Tree\", \"I'm Quitting the Hero's Party\", \"The Reborn Young Lord Is an Ass...\", and concludes with \"Is this Hunter for Real?\" and \"The S-Class Hunter Doesn't Want...\". All entries consistently display their reading progress and a rating."
+        }
+      ]
+    },
+    {
+      "video_id": "7537853857456459039",
+      "category": "Games",
+      "file": "videos/7537853857456459039.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A young man is sitting at a desk, picking up and putting on his gaming headphones with a microphone, getting ready to play."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The young man, now wearing headphones, smiles excitedly and points towards the left, indicating he found something important."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The young man looks terrified, his eyes wide, and he quickly turns his head to the right, as if reacting to a sudden scare or threat."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "The young man squints at the screen with a questioning and slightly uncomfortable expression, then rubs his hands together while looking at the screen."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 88
+}

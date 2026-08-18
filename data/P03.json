@@ -1,0 +1,653 @@
+{
+  "participant": "P03",
+  "videos": [
+    {
+      "video_id": "7106287518491921706",
+      "category": "Family",
+      "file": "videos/7106287518491921706.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A black dog runs in a large grassy field. A white and gray dog joins the black dog and they approach a brown cow behind a fence. A house is visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "The white and gray dog continues to chase the brown cow, which runs away along the fence line in the grassy field."
+        }
+      ]
+    },
+    {
+      "video_id": "7534762757531454742",
+      "category": "Drama",
+      "file": "videos/7534762757531454742.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A woman with long brown hair, wearing a dark top, is energetically dancing and jumping around a room, holding a white can. A black dog is moving around her feet."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 13.0,
+          "visual_description": "The woman is now sitting on a bed, visibly distressed and crying, still holding the white can."
+        },
+        {
+          "idx": 3,
+          "start": 13.0,
+          "end": 17.0,
+          "visual_description": "The woman stands up again, still appearing distressed and crying, actively gesturing with the can in her hand."
+        },
+        {
+          "idx": 4,
+          "start": 17.0,
+          "end": 20.0,
+          "visual_description": "The woman is sitting back on the bed, looking upset and using hand gestures while talking."
+        },
+        {
+          "idx": 5,
+          "start": 20.0,
+          "end": 23.0,
+          "visual_description": "The scene returns to the woman dancing and jumping with the dog, but the dog is now standing still and intently looking towards a doorway."
+        }
+      ]
+    },
+    {
+      "video_id": "7422333568099142918",
+      "category": "Daily Life",
+      "file": "videos/7422333568099142918.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "From a low angle, a worker's feet in work boots and hands in orange gloves are seen on a rebar grid. The worker uses a rebar tying tool, twisting a wire around two intersecting rebar rods."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The worker completes the twisting motion with the rebar tying tool. The tool is then moved slightly, preparing for the next tie."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The worker's left hand, wearing an orange glove, picks up a small black tie wire from the rebar structure. The worker then wraps this tie wire around a new intersection of two rebar rods."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "The worker uses the rebar tying tool to hook onto the newly placed tie wire. They pull and twist the tool, tightening the wire around the rebar rods to secure them."
+        }
+      ]
+    },
+    {
+      "video_id": "7553619558330912018",
+      "category": "Shows",
+      "file": "videos/7553619558330912018.mp4",
+      "duration": 18.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A three-panel shot. The top and bottom panels display five animated male characters posing. The middle panel shows a hand holding a small animated doll with blue hair and a pink sweater, in front of a large billboard featuring a similar blue-haired animated character."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "A three-panel shot. The top and bottom panels continue to display five animated male characters. The middle panel now shows the hand holding a small animated doll with black hair and a white shirt, in front of a large billboard featuring a similar black-haired animated character."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "A three-panel shot. The top and bottom panels continue to display five animated male characters. The middle panel now shows the hand holding a small animated doll with purple hair and a blue patterned shirt, in front of a large billboard featuring a similar purple-haired animated character."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "A three-panel shot. The top and bottom panels continue to display five animated male characters. The middle panel now shows the hand holding a small animated doll with pink hair and a yellow jacket, in front of a large billboard featuring a similar pink-haired animated character."
+        },
+        {
+          "idx": 5,
+          "start": 15.0,
+          "end": 19.0,
+          "visual_description": "A three-panel shot. The top and bottom panels continue to display five animated male characters. The middle panel now shows the hand holding a small animated doll with grey hair covering its eyes and a purple and orange top, in front of a large billboard featuring a similar grey-haired animated character."
+        }
+      ]
+    },
+    {
+      "video_id": "7535628818149608735",
+      "category": "Outfit",
+      "file": "videos/7535628818149608735.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A woman with long dark hair tied in a high ponytail sits in a car, wearing a light blue puffer jacket and a pearl necklace, making facial expressions as she speaks."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 14.0,
+          "visual_description": "A woman with long wavy dark hair, wearing a gold fringe halter top, low-rise denim jeans with a wide decorative dark belt featuring a large gold ring buckle, and gold heels, walks confidently down a hallway, holding a gold clutch and posing."
+        }
+      ]
+    },
+    {
+      "video_id": "7331915318987607338",
+      "category": "Food",
+      "file": "videos/7331915318987607338.mp4",
+      "duration": 43.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A hand cuts a golden-brown crunch wrap on a wooden board. The crunch wrap is then lifted and held in two hands, revealing the savory filling inside. It sits alongside another crunch wrap and three small white bowls containing guacamole, sour cream, and salsa."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 9.0,
+          "visual_description": "Ground beef is cooked in a black pan, being stirred with a wooden spoon. Water is poured over the beef, which is then stirred again. The pan is covered with a clear lid."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 14.0,
+          "visual_description": "A large, round flour tortilla lies on a wooden cutting board, with piles of chopped lettuce and diced tomatoes to its left. A hand uses a knife to cut the tortilla in half, then cuts one of the halves in half again, creating three quarters and one smaller triangle of tortilla. The smaller triangle is removed."
+        },
+        {
+          "idx": 4,
+          "start": 14.0,
+          "end": 26.0,
+          "visual_description": "On a large flour tortilla placed on a wooden board, taco meat is spread, followed by salsa, diced tomatoes, a spoonful of guacamole, and several tortilla chips. Sour cream is added, then chopped lettuce, and finally, shredded cheese."
+        },
+        {
+          "idx": 5,
+          "start": 26.0,
+          "end": 33.0,
+          "visual_description": "A hand carefully folds the edges of the large tortilla inward, creating a hexagonal shape that encapsulates all the fillings. A smaller, cut tortilla piece is placed on top of the folded center to complete the wrap."
+        },
+        {
+          "idx": 6,
+          "start": 33.0,
+          "end": 37.0,
+          "visual_description": "Four hexagonal crunch wraps are placed onto a hot black griddle. They are cooked until golden brown and slightly crispy on one side."
+        },
+        {
+          "idx": 7,
+          "start": 37.0,
+          "end": 43.0,
+          "visual_description": "A cooked, golden-brown crunch wrap is placed on a wooden cutting board. A hand cuts it in half with a knife, then lifts and holds the two halves, showcasing the rich, layered ingredients inside."
+        }
+      ]
+    },
+    {
+      "video_id": "7343589828971220226",
+      "category": "Fitness & Health",
+      "file": "videos/7343589828971220226.mp4",
+      "duration": 34.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A female weightlifter, wearing a blue, red, yellow, and black singlet, knee pads, and wrist wraps, walks confidently onto a dark stage and takes her position in front of a barbell."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The woman bends down to grip a barbell with large yellow and red weight plates, preparing to lift it."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 15.0,
+          "visual_description": "The woman lifts the heavy barbell from the floor, bringing it up to rest on her shoulders, getting ready for the final push."
+        },
+        {
+          "idx": 4,
+          "start": 15.0,
+          "end": 19.0,
+          "visual_description": "With a powerful motion, the woman pushes the barbell overhead, fully extending her arms and balancing the weight."
+        },
+        {
+          "idx": 5,
+          "start": 19.0,
+          "end": 22.0,
+          "visual_description": "The woman drops the barbell to the ground and walks towards the right side of the frame, moving away from the lifting platform."
+        },
+        {
+          "idx": 6,
+          "start": 22.0,
+          "end": 28.0,
+          "visual_description": "The weightlifter walks towards the left side of the stage, adjusting her wrist wraps and waist belt, with illuminated structures in the background."
+        },
+        {
+          "idx": 7,
+          "start": 28.0,
+          "end": 34.0,
+          "visual_description": "The woman continues walking confidently as the stage lights change colors, casting blue, green, and purple hues on her and the surroundings."
+        }
+      ]
+    },
+    {
+      "video_id": "7466122713074109729",
+      "category": "Singing & Dancing",
+      "file": "videos/7466122713074109729.mp4",
+      "duration": 48.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 40.0,
+          "visual_description": "A young man with dark hair, wearing a dark hoodie, sits on the ground in a parking garage. He is singing directly into the camera, wearing white earbuds, and holding his left knee with both hands."
+        },
+        {
+          "idx": 2,
+          "start": 40.0,
+          "end": 42.0,
+          "visual_description": "The young man quickly turns his head to the left, startled by a sound, then briefly faces forward before quickly turning his head to the left again with a surprised expression."
+        },
+        {
+          "idx": 3,
+          "start": 42.0,
+          "end": 48.0,
+          "visual_description": "The young man looks forward, then slowly turns his head to the left, appearing confused and unsure."
+        }
+      ]
+    },
+    {
+      "video_id": "7057727079848103169",
+      "category": "Comedy",
+      "file": "videos/7057727079848103169.mp4",
+      "duration": 26.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A man with a beard and brown hair, wearing a gray shirt, speaks directly to the camera. Behind him, a partial view of the Wordle game UI is visible, which then transitions to a news article about Wordle."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 19.0,
+          "visual_description": "The man continues to speak to the camera. The background shifts from the news article to a full Wordle game grid, where letters are then displayed as guesses are made."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 26.0,
+          "visual_description": "The man continues speaking to the camera. The Wordle game grid behind him is sequentially filled with the words \"WIVES\", \"LEAVE\", \"YOUR\", \"ALONE\", \"SORRY\", and \"SUGAR\", with the letters lighting up in green and yellow to indicate a solved puzzle."
+        }
+      ]
+    },
+    {
+      "video_id": "7557448386857667858",
+      "category": "Lipsync",
+      "file": "videos/7557448386857667858.mp4",
+      "duration": 61.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 43.0,
+          "visual_description": "A smartphone screen shows a music player interface with a solid green background. White text displays song lyrics, scrolling upwards. The song title is 'Everything is romantic featuring carolin...' by 'Charli xcx, Caroline Polachek.' A play button and progress bar are visible at the bottom."
+        },
+        {
+          "idx": 2,
+          "start": 43.0,
+          "end": 61.0,
+          "visual_description": "The screen turns black, and a red and yellow flower with a green stem appears in the center. White text, 'fall in love again and again,' repeatedly appears and disappears around the flower."
+        }
+      ]
+    },
+    {
+      "video_id": "7524677359136509215",
+      "category": "Games",
+      "file": "videos/7524677359136509215.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "The screen displays multiple pixel art and anime-style game icons, which zoom in and out with a glitch effect."
+        },
+        {
+          "idx": 999,
+          "start": 3.0,
+          "end": 14.0,
+          "visual_description": "A low-angle front view of the black Audi sedan, parked partially in a puddle. The front grille, headlights, and custom wheels are visible, with trees and water in the background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 14.0,
+          "visual_description": "A pixel art game scene inside a subway car features various female characters. They appear, move along the car, change positions, and some characters' outfits change, populating the subway car."
+        }
+      ]
+    },
+    {
+      "video_id": "7216523243585326341",
+      "category": "Relationship",
+      "file": "videos/7216523243585326341.mp4",
+      "duration": 19.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A wide shot of a sunset over the ocean. The sky is filled with dramatic orange and red clouds, with their vibrant colors reflected on the water's surface as gentle waves roll in."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The camera shifts to a different sunset scene, revealing a rocky coastline. Large boulders are scattered along the shore, with waves crashing around them. Distant mountains are visible under a sky that transitions from bright orange at the horizon to a softer grey above."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "A close-up shot of a beach at sunset. The sun, a bright orb on the horizon, casts a long, golden reflection across the wet sand where calm waves gently lap. Dark clouds are visible in the upper sky."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 19.0,
+          "visual_description": "A low-angle view shows the ocean with waves rippling towards the viewer. The horizon glows with intense orange and yellow hues, with distant landmasses silhouetted against the colorful sky."
+        }
+      ]
+    },
+    {
+      "video_id": "7287910121227701536",
+      "category": "Beauty Care",
+      "file": "videos/7287910121227701536.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A close-up shot shows a hand wearing a white glove applying dark blue nail polish to the tip of a long, light pink-coated fingernail. The brush then swirls the blue polish upwards to create a marble effect on the nail."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The camera slightly pulls back to reveal the finished nail art, which is now glowing with a blue light. The background transitions to a dark, starry night sky with a vibrant blue cloud-like nebula surrounding the nail."
+        }
+      ]
+    },
+    {
+      "video_id": "7541835321030249750",
+      "category": "Education",
+      "file": "videos/7541835321030249750.mp4",
+      "duration": 19.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 9.0,
+          "visual_description": "A hot air balloon with green and white stripes is descending over a residential street lined with parked cars and houses. A person walks on the sidewalk with a dog, while others watch the balloon. The balloon's burner is visible, emitting flames."
+        },
+        {
+          "idx": 2,
+          "start": 9.0,
+          "end": 19.0,
+          "visual_description": "The hot air balloon has landed on the residential street, with its basket now on the ground between parked cars. Several people are holding onto the basket, trying to stabilize it as the large balloon deflates and sways above the street."
+        }
+      ]
+    },
+    {
+      "video_id": "7319563658533752110",
+      "category": "Technology",
+      "file": "videos/7319563658533752110.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A woman with her hair in a bun is sitting at a white desk, typing on a black keyboard. A drink with a straw is on the desk. She is wearing a pink long-sleeve shirt and dark pants. A computer monitor is visible on the left, and a gaming chair is on the right."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The woman is standing inside a pantry, looking at shelves filled with various food items. She is holding a box and looking through the contents."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "The woman is back at her desk, sitting in the gaming chair. She is holding a black bowl in her left hand and eating from it with a spoon in her right hand. The computer monitor is still visible."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 15.0,
+          "visual_description": "The woman is sitting at her desk, looking at the computer screen. She quickly makes a peace sign gesture with her right hand, then pushes away from the desk and stands up, stretching her arms."
+        }
+      ]
+    },
+    {
+      "video_id": "7570922173896920350",
+      "category": "Animals",
+      "file": "videos/7570922173896920350.mp4",
+      "duration": 17.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A white cat with blue eyes lies under a blanket on a bed, and a grey cat snuggles next to it, licking its head."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 8.0,
+          "visual_description": "A grey cat and a white cat are snuggled together under a blue blanket on a bed. The grey cat is lying down, and the white cat is nestled against it with its eyes closed, appearing very content."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 11.0,
+          "visual_description": "A white cat is lying on top of a grey cat, with its paws wrapped around the grey cat, both resting on a pink pillow and a green blanket. An open tablet is visible in the foreground."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 13.0,
+          "visual_description": "A grey cat is lying down with a white cat playfully batting at its face, both resting on a pink pillow and a green blanket."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 16.0,
+          "visual_description": "A grey cat and a white cat are sleeping peacefully on a pink blanket adorned with strawberries. The white cat is cuddling four tiny, newborn kittens, all sleeping soundly."
+        }
+      ]
+    },
+    {
+      "video_id": "7551933093406428438",
+      "category": "Anime & Comics",
+      "file": "videos/7551933093406428438.mp4",
+      "duration": 41.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A black and white animated scene shows a male character with a worried expression, wearing a patterned kimono-style uniform and earrings. A female character with a calm expression and a butterfly hairpin stands beside him. Speech bubbles appear above them as the male character speaks."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 17.0,
+          "visual_description": "The black and white animated scene continues. The female character speaks with a calm expression, while the male character still looks worried. Speech bubbles are present."
+        },
+        {
+          "idx": 3,
+          "start": 17.0,
+          "end": 22.0,
+          "visual_description": "The black and white animated scene continues. The male character speaks, looking worried, with speech bubbles visible."
+        },
+        {
+          "idx": 4,
+          "start": 22.0,
+          "end": 32.0,
+          "visual_description": "A close-up, black and white animated shot shows the side profile of the female character's face, slightly smiling, with her mouth near the male character's ear. The male character's face is out of focus, showing a sweat drop on his cheek. A speech bubble is visible as she speaks."
+        },
+        {
+          "idx": 5,
+          "start": 32.0,
+          "end": 36.0,
+          "visual_description": "The scene transitions to a medium shot of the male character, now in black and white, standing indoors and holding a katana. He looks determined."
+        },
+        {
+          "idx": 6,
+          "start": 36.0,
+          "end": 41.0,
+          "visual_description": "The scene transitions to a close-up, now in color, of the female character's face. She has purple hair and a butterfly hairpin, and a subtle, knowing smile."
+        }
+      ]
+    },
+    {
+      "video_id": "7508402805942586654",
+      "category": "Sports",
+      "file": "videos/7508402805942586654.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young boy, wearing a pink baseball jersey, a green and white baseball cap, and a baseball glove, looks directly at the camera."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 5.0,
+          "visual_description": "The same young boy, now wearing a pink baseball jersey, a blue baseball cap with the number 48, and a baseball glove, looks directly at the camera."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 13.0,
+          "visual_description": "A low-angle shot from behind a catcher's helmet shows a baseball field with a pitcher in the distance. The pitcher throws the ball, stumbles, and falls to the ground."
+        }
+      ]
+    },
+    {
+      "video_id": "7541954431525408018",
+      "category": "Society",
+      "file": "videos/7541954431525408018.mp4",
+      "duration": 44.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A lush green field with colorful flowers under a bright sky. A skeleton lies on the grass, then sits up, stands, and walks away carrying a smaller skeleton."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "Two skeletons sit on a dark rooftop at dusk, looking at an open book and a glowing lamp. The sky is deep blue with clouds and distant city lights. One skeleton embraces the other, then they hold hands and gaze at each other."
+        },
+        {
+          "idx": 3,
+          "start": 12.0,
+          "end": 18.0,
+          "visual_description": "Two skeletons relax on sunny grass under trees, surrounded by art supplies, a picnic basket, and a mug. One skeleton paints on a canvas while the other reads a book. Small hearts float around them."
+        },
+        {
+          "idx": 4,
+          "start": 18.0,
+          "end": 24.0,
+          "visual_description": "A golden field with a small red house on a hill in the distance, bathed in sunset hues. Two skeletons stand near a pond that reflects them and the house. They hold hands, dance, and then separate."
+        },
+        {
+          "idx": 5,
+          "start": 24.0,
+          "end": 32.0,
+          "visual_description": "A dark forest scene with tall trees and a reflective body of water. A skeleton is lying on its back on the ground, with its head resting on a smaller skull, then lifts its leg to reassemble its bones."
+        },
+        {
+          "idx": 6,
+          "start": 32.0,
+          "end": 39.0,
+          "visual_description": "A vast, rolling green landscape filled with wildflowers under a soft sky. A skeleton appears on the left, falls and rolls, then sits up, and continues to roll out of frame."
+        },
+        {
+          "idx": 7,
+          "start": 39.0,
+          "end": 45.0,
+          "visual_description": "A top-down view of a skeleton lying on bright green grass, surrounded by colorful heart-shaped petals. A red vintage radio and scattered bones are nearby. A golden heart appears in the skeleton's chest and glows."
+        }
+      ]
+    },
+    {
+      "video_id": "7328185580653645088",
+      "category": "Cars",
+      "file": "videos/7328185580653645088.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A split screen displays \"Me in 2015:\" at the top and \"How car will look like in 2024\" at the bottom. In the top half, a man with dark curly hair looks surprised while holding a phone. In the bottom half, multiple futuristic flying car designs rapidly appear and disappear, showing various shapes and colors against city backgrounds."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "The man covers his mouth with his hand, looking shocked. The bottom half of the screen continues to display a rapid succession of diverse futuristic flying car designs, each briefly shown flying over a cityscape."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "The man removes his hand from his mouth and looks around with a surprised expression. The bottom half cycles through more futuristic flying car designs, all depicted flying in urban environments."
+        },
+        {
+          "idx": 4,
+          "start": 14.0,
+          "end": 20.0,
+          "visual_description": "The man again covers his mouth with his hand, showing intense surprise. The bottom half continues to change rapidly, featuring various futuristic car designs, including a yellow ground-based vehicle and several flying models."
+        },
+        {
+          "idx": 5,
+          "start": 20.0,
+          "end": 22.0,
+          "visual_description": "The man removes his hand from his mouth and looks around with a surprised expression. The final two futuristic car designs are shown: a sleek flying car and an orange and black model flying at street level."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 81
+}

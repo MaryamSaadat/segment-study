@@ -1,0 +1,647 @@
+{
+  "participant": "P10",
+  "videos": [
+    {
+      "video_id": "7161155547973209390",
+      "category": "Comedy",
+      "file": "videos/7161155547973209390.mp4",
+      "duration": 6.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young woman with reddish-brown hair, wearing a black jacket and a necklace, stands partially visible on the right side of the frame, looking up and to her right in an outdoor parking lot. A black car and a building are in the background under a cloudy sky."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "The young woman continues to stand, and Batman, in his dark suit and cowl, appears behind her from the left, extending his right hand forward towards the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7525532008794148118",
+      "category": "Lipsync",
+      "file": "videos/7525532008794148118.mp4",
+      "duration": 19.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A close-up shot of a laptop screen displaying song lyrics in white text on a black background, with a glowing keyboard visible at the bottom. The first line, \"And I forget just why I taste,\" is highlighted."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "A close-up shot of a laptop screen displaying song lyrics in white text on a black background, with a glowing keyboard visible at the bottom. The highlighted lyric changes to the next line."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 13.0,
+          "visual_description": "A close-up shot of a laptop screen displaying song lyrics in white text on a black background, with a glowing keyboard visible at the bottom. The highlighted lyric changes to the next line."
+        },
+        {
+          "idx": 4,
+          "start": 13.0,
+          "end": 17.0,
+          "visual_description": "A close-up shot of a laptop screen displaying song lyrics in white text on a black background, with a glowing keyboard visible at the bottom. The highlighted lyric changes to the next line."
+        },
+        {
+          "idx": 5,
+          "start": 17.0,
+          "end": 20.0,
+          "visual_description": "A close-up shot of a laptop screen displaying song lyrics in white text on a black background, with a glowing keyboard visible at the bottom. The highlighted lyric changes to the next line."
+        }
+      ]
+    },
+    {
+      "video_id": "7355420634958089505",
+      "category": "Beauty Care",
+      "file": "videos/7355420634958089505.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A woman with her hair pulled back and wearing a gold hoop earring is shown in a close-up, highlighting her visibly glowy skin."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The camera focuses on an orange and white bottle of Theramid C-Tetra E.F. serum, displaying its ingredients: Vitamin C, Vitamin E, and Ferulic Acid."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 11.0,
+          "visual_description": "A white bottle of Colibri Skincare Niacinamide Booster is featured in a close-up, indicating it is suitable for all skin types."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 15.0,
+          "visual_description": "The video shows a close-up of a white tube of Transparent Lab Lightweight Sunscreen with SPF 50+ and PPD 30."
+        }
+      ]
+    },
+    {
+      "video_id": "7242016490306735406",
+      "category": "Education",
+      "file": "videos/7242016490306735406.mp4",
+      "duration": 20.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A person's hands are counting stacks of money, including hundred, twenty, and ten dollar bills, on a white desk. A tablet displaying an image of high heels is in the background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "A person's hands are placing folded stacks of twenty-dollar bills into a clear, iridescent money organizer on a white desk."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "A person's hands are placing folded stacks of ten-dollar bills into a clear, iridescent money organizer on a white desk."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 12.0,
+          "visual_description": "A person is holding a tablet and using a stylus to write \"June 2nd Paid $2,000\" in a digital \"Income Tracker\" on the screen."
+        },
+        {
+          "idx": 5,
+          "start": 12.0,
+          "end": 15.0,
+          "visual_description": "A person is using a stylus to write \"June 2nd Self Care $150\", \"June 7th Saving $300\", and \"June 7th Vacay-Bday $200\" in a \"Savings Tracker\" on a tablet."
+        },
+        {
+          "idx": 6,
+          "start": 15.0,
+          "end": 19.0,
+          "visual_description": "A person's hands are folding a stack of hundred-dollar bills and placing them into a small, light purple quilted pouch with a gold zipper."
+        }
+      ]
+    },
+    {
+      "video_id": "7512651545998069038",
+      "category": "Daily Life",
+      "file": "videos/7512651545998069038.mp4",
+      "duration": 6.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young man in a graduation cap and gown kneels on a sports field, facing a young girl. They are looking at each other, with a stadium visible in the background at night."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "The camera moves closer as the young man in the graduation gown asks the girl a question. The girl nods and then embraces the boy in a hug."
+        }
+      ]
+    },
+    {
+      "video_id": "7563766085699357966",
+      "category": "Anime & Comics",
+      "file": "videos/7563766085699357966.mp4",
+      "duration": 27.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A top-down view shows a person's legs in camouflage pants and unique shoes. A hand holds a blue pen over a desk with a drawing of Jesus, moving the pen as if erasing."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 10.0,
+          "visual_description": "A person's hand holds a clear spray bottle with a white pump and sprays liquid onto the pencil drawing of Jesus on the desk."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 12.0,
+          "visual_description": "The drawing of Jesus on the desk is now covered in drops of liquid, and the person's feet in brown slippers are visible below, near some liquid drips on the floor."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 14.0,
+          "visual_description": "The camera shifts back to the drawing, which is now partially smudged, with more liquid visible on the desk."
+        },
+        {
+          "idx": 5,
+          "start": 14.0,
+          "end": 21.0,
+          "visual_description": "A hand uses a brown paper towel to vigorously wipe and rub the drawing of Jesus on the desk, smearing the pencil marks until it is nearly erased."
+        },
+        {
+          "idx": 6,
+          "start": 21.0,
+          "end": 24.0,
+          "visual_description": "A hand holds up the brown paper towel, which is heavily soiled with dark, wet pencil marks and appears crumpled."
+        },
+        {
+          "idx": 7,
+          "start": 24.0,
+          "end": 28.0,
+          "visual_description": "The desk surface is mostly clean, with faint smudges remaining. The hand gives the desk a final wipe with the paper towel."
+        }
+      ]
+    },
+    {
+      "video_id": "7539878115997289751",
+      "category": "Fitness & Health",
+      "file": "videos/7539878115997289751.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A woman in a blue athletic outfit and white sneakers performs a Bulgarian split squat, holding a dumbbell in each hand. Her right foot is elevated on a bench as she lowers her body into the squat."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "In a darker gym setting, a woman in a black t-shirt and light blue shorts performs a Bulgarian split squat. Her right foot is elevated on a bench, and she uses a tall black gym rack for support with both hands. She moves through the full range of the squat."
+        }
+      ]
+    },
+    {
+      "video_id": "7019752233571060997",
+      "category": "Relationship",
+      "file": "videos/7019752233571060997.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A young man is on a bed, putting on a black long-sleeved shirt. A young woman sits next to him and helps him pull the shirt down. They then hug."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "A young woman is sitting on the bed, holding a red box of chocolates, several chocolate bars, and a purple water bottle. She looks at the camera and smiles."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The young woman hands the red box of chocolates to the young man who is sitting beside her on the bed. He smiles as he receives them."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "The young woman strokes the young man's hair and then embraces him, resting her head near his while they sit close together on the bed."
+        }
+      ]
+    },
+    {
+      "video_id": "7247630146126040362",
+      "category": "Drama",
+      "file": "videos/7247630146126040362.mp4",
+      "duration": 67.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A young man sits indoors, wearing a dark blue t-shirt and speaking into a black microphone. A ceiling fan is visible above him, and LED strip lights adorn the top of the wall."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "A man wearing a light-colored beanie and a tie-dye shirt is seen from the chest up, talking directly to the camera. The scene is bathed in red lighting."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "The young man from the first segment speaks into a microphone. To his upper left, a square image of Leatherface from The Texas Chainsaw Massacre is displayed. The text \"Texas chainsaw massacre guy\" is beneath the image."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 17.0,
+          "visual_description": "The man in the beanie, lit with red light, continues to speak to the camera, gesturing slightly."
+        },
+        {
+          "idx": 5,
+          "start": 17.0,
+          "end": 29.0,
+          "visual_description": "The young man speaks into a microphone. To his upper left, a square image of Chucky, the doll, holding a knife, is displayed. The text \"Chucky\" is beneath the image."
+        },
+        {
+          "idx": 6,
+          "start": 29.0,
+          "end": 42.0,
+          "visual_description": "The man in the beanie, lit with red light, continues to speak to the camera, making various facial expressions."
+        },
+        {
+          "idx": 7,
+          "start": 42.0,
+          "end": 49.0,
+          "visual_description": "The young man speaks into a microphone. To his upper left, a square image of Pennywise the Clown is displayed. The text \"Pennywise\" is beneath the image."
+        },
+        {
+          "idx": 8,
+          "start": 49.0,
+          "end": 67.0,
+          "visual_description": "The man in the beanie, lit with red light, continues to speak to the camera, expressing strong opinions."
+        }
+      ]
+    },
+    {
+      "video_id": "7550861792214355213",
+      "category": "Shows",
+      "file": "videos/7550861792214355213.mp4",
+      "duration": 7.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A woman with long blonde hair and red nail polish is lying down, looking surprised with her mouth open, and has one hand covering part of her face."
+        },
+        {
+          "idx": 999,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The woman performs cable kickbacks. She is standing next to a cable machine, holding onto it for support, and attaches an ankle strap to her right foot, then kicks her leg backward against the resistance of the cable. She then swaps to her left leg."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "A television screen shows the streaming service interface for a show titled \"THE GIRLFRIEND,\" displaying show details and episode selection."
+        }
+      ]
+    },
+    {
+      "video_id": "7520210490958548246",
+      "category": "Food",
+      "file": "videos/7520210490958548246.mp4",
+      "duration": 7.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A close-up shot shows two lumps of dough being kneaded inside a bread maker, coated with flour."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "A man with a beard and tattoos, his face covered in white powder, points with his right hand and then rubs his powdered hands together."
+        }
+      ]
+    },
+    {
+      "video_id": "7538282891336371511",
+      "category": "Technology",
+      "file": "videos/7538282891336371511.mp4",
+      "duration": 7.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A smartphone displays its home screen with various app icons and widgets. A hand quickly swipes across the screen multiple times, interacting with the display."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "The smartphone screen changes to display a 'Time Limit' notification for TikTok, showing that the limit has been reached, with an 'OK' button at the bottom."
+        }
+      ]
+    },
+    {
+      "video_id": "7308468857465851178",
+      "category": "Games",
+      "file": "videos/7308468857465851178.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A man sits in a recliner, holding a controller and looking at a large television screen, which displays a vibrant video game. The room is dimly lit with blue lighting, and multiple shelves filled with video game consoles are visible next to the TV."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "The man continues to sit comfortably in the recliner chair, engrossed in the video game displayed on the large television screen. The blue ambient lighting in the room remains consistent."
+        }
+      ]
+    },
+    {
+      "video_id": "7301885062549671210",
+      "category": "Cars",
+      "file": "videos/7301885062549671210.mp4",
+      "duration": 37.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A person sprays a dirty, dark grey car seat with a pink cleaning solution, creating foam. A bottle of \"MAD XTREME APC\" cleaner is visible in the top left corner of the frame."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 8.0,
+          "visual_description": "The person uses a powered drill with a brush attachment to scrub the foamy, dirty car seat, spreading the pink solution and foam."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 37.0,
+          "visual_description": "The person uses a carpet extractor tool to suction the pink, foamy solution from the car seat, revealing cleaner stripes of the grey fabric underneath. They systematically clean the entire seat, showing the dirt being removed."
+        }
+      ]
+    },
+    {
+      "video_id": "7553315555957148983",
+      "category": "Society",
+      "file": "videos/7553315555957148983.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A long hallway has a line of men in casual clothes, some wearing masks, standing along the left wall. A man in a white t-shirt walks away from the camera, and a woman pushing a baby in a pink stroller follows him, also walking away from the camera."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The woman with the baby stroller continues walking down the hallway. A man in a suit with a blue tie steps forward from the right side of the hallway to greet the man in the white shirt who is now facing him. They shake hands."
+        }
+      ]
+    },
+    {
+      "video_id": "7258684120170089755",
+      "category": "Family",
+      "file": "videos/7258684120170089755.mp4",
+      "duration": 35.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A Black woman in a white crop top and blue jeans, a white man in a white t-shirt and dark pants, a boy with dreadlocks in a cream t-shirt, and a younger boy in a yellow Pikachu onesie are standing in a line. They sway their arms and bodies to the beat."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "The woman and man continue to sway their bodies and move their arms. The woman smiles and the man looks up as they dance. The two sons also move their arms and sway."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "The woman begins to move her hips and arms more expressively, with a wide smile. The man moves his arm in sync with her. The sons continue to dance in the background."
+        },
+        {
+          "idx": 4,
+          "start": 15.0,
+          "end": 20.0,
+          "visual_description": "The woman and man continue their synchronized dance, with the woman making sweeping arm movements. The man also moves his body and arm. The two sons behind them continue to sway."
+        },
+        {
+          "idx": 5,
+          "start": 20.0,
+          "end": 25.0,
+          "visual_description": "The woman turns to her side and moves her hips. The man dances next to her, moving his arms and body. The eldest son also moves his arms and torso while the youngest son continues to sway."
+        },
+        {
+          "idx": 6,
+          "start": 25.0,
+          "end": 30.0,
+          "visual_description": "The woman and man dance side by side, swaying their hips and arms. The man briefly covers his head with his hands while the sons behind them continue their rhythmic movements."
+        },
+        {
+          "idx": 7,
+          "start": 30.0,
+          "end": 35.0,
+          "visual_description": "The woman moves her arms in a circular motion and smiles. The man puts his hand to his ear, then places it on his hip. The two sons continue to dance, with the youngest making more dynamic arm movements."
+        }
+      ]
+    },
+    {
+      "video_id": "7041633414646287663",
+      "category": "Outfit",
+      "file": "videos/7041633414646287663.mp4",
+      "duration": 26.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A man in a white t-shirt stands in front of a poster of a woman with dramatic blue eyeshadow, making a playful expression."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 13.0,
+          "visual_description": "The man applies liquid foundation to his nose using a dropper. He then uses a makeup brush to apply and blend foundation on his right cheek. He then uses a contour stick to apply product to his jawline."
+        },
+        {
+          "idx": 3,
+          "start": 13.0,
+          "end": 18.0,
+          "visual_description": "The man uses a small brush to apply blue eyeshadow to his eyelid, looking down at the makeup palette."
+        },
+        {
+          "idx": 4,
+          "start": 18.0,
+          "end": 21.0,
+          "visual_description": "The man lifts his head, showing his dramatic blue eye makeup with long eyelashes and a subtle smile."
+        },
+        {
+          "idx": 5,
+          "start": 21.0,
+          "end": 26.0,
+          "visual_description": "The man is seen standing with a full face of makeup, including bold blue eyeshadow and contoured cheeks. He poses for the camera and makes a pouting face."
+        }
+      ]
+    },
+    {
+      "video_id": "7209519421675588910",
+      "category": "Animals",
+      "file": "videos/7209519421675588910.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A person in a black sweater and blue jeans is securing the top of a clear pet carrier, which has a green frame and wheels. Inside the carrier, a small brown poodle wearing a red and green sweater sits on a light blue blanket. A Christmas tree decoration is visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 13.0,
+          "visual_description": "The person is walking outdoors, pulling the clear pet carrier with the small brown poodle inside. The carrier has an extended green handle, and the poodle is wearing a red and green sweater, looking forward. The background shows a paved road with parked cars and buildings."
+        }
+      ]
+    },
+    {
+      "video_id": "7208190683839089925",
+      "category": "Sports",
+      "file": "videos/7208190683839089925.mp4",
+      "duration": 60.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A driver in a white racing suit and helmet skillfully maneuvers a white and neon green quad bike around a right-hand turn on an asphalt road. The quad bike leans into the turn as it passes hay bale barriers, with spectators observing from a grassy embankment in the background."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 13.0,
+          "visual_description": "A quad bike, driven by a person in a black and white racing suit, approaches a curve from the left, briefly lifting its front left wheel off the ground before smoothly rounding the bend and continuing on the asphalt road. Protective barriers are seen along the roadside."
+        },
+        {
+          "idx": 3,
+          "start": 13.0,
+          "end": 20.0,
+          "visual_description": "A driver, clad in a black and blue racing suit, guides a blue and white quad bike around a sharp right turn on a winding road, passing hay bales and spectators positioned on an uphill grassy area. The quad bike exits the frame quickly."
+        },
+        {
+          "idx": 4,
+          "start": 20.0,
+          "end": 28.0,
+          "visual_description": "A blue and white quad bike with the number 696 is driven by a person in a black and blue suit. It approaches and rounds a left-hand curve on an asphalt track, passing hay bale barriers and an audience on a sloped hillside before disappearing from view."
+        },
+        {
+          "idx": 5,
+          "start": 28.0,
+          "end": 37.0,
+          "visual_description": "A quad bike with a driver in a black and red racing suit and helmet races down an asphalt road, making a slight left turn. White sandbag barriers are visible along the side of the road, and green fields stretch into the background under a sunny sky."
+        },
+        {
+          "idx": 6,
+          "start": 37.0,
+          "end": 47.0,
+          "visual_description": "A driver in a white, black, and red racing suit and helmet approaches a left-hand turn on an asphalt road with a white quad bike, number 697. The driver navigates the turn, passing hay bales on the side of the road, and then exits the frame."
+        },
+        {
+          "idx": 7,
+          "start": 47.0,
+          "end": 60.0,
+          "visual_description": "A driver in a white and blue racing suit and helmet pilots a blue and white quad bike, number 683, around a left-hand curve on an asphalt track. The quad bike leans into the turn as it passes concrete barriers and an orange safety net, with spectators watching from a hillside."
+        }
+      ]
+    },
+    {
+      "video_id": "7397747549345500459",
+      "category": "Singing & Dancing",
+      "file": "videos/7397747549345500459.mp4",
+      "duration": 21.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A close-up of a person's face, wearing a purple durag and nose and eyebrow piercings, with their eyes closed and a subtle smile. The background is a wall decorated with string lights and pictures."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "A hand enters the frame from the top right and points downwards, while the person's face remains close-up with eyes closed and a subtle smile. The background has string lights."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The person's eyes open wide, and their mouth opens in an exaggerated smile or laugh. The face is illuminated with a reddish hue."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 14.0,
+          "visual_description": "The person's face quickly moves out of the frame, briefly revealing a wall with blue string lights, and then moves back into view, still with an exaggerated open-mouthed expression."
+        },
+        {
+          "idx": 5,
+          "start": 14.0,
+          "end": 21.0,
+          "visual_description": "A very close-up of the person's face, with their mouth wide open in an exaggerated expression and eyes closed or squinting. Their face has a reddish tint."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 80
+}

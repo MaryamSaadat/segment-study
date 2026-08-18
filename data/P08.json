@@ -1,0 +1,683 @@
+{
+  "participant": "P08",
+  "videos": [
+    {
+      "video_id": "6864713878639627525",
+      "category": "Comedy",
+      "file": "videos/6864713878639627525.mp4",
+      "duration": 19.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man and a woman are seated in a car. The man holds a red phone which is ringing, and he looks at the woman beside him."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 8.0,
+          "visual_description": "The man answers the red phone and holds it to his ear, talking. The woman sits next to him, looking forward."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The woman's eyes widen dramatically and her mouth drops open in a shocked expression, looking at the man."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "The woman shouts, looking at the man. The man looks at her with a surprised expression and then talks into his phone."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 19.0,
+          "visual_description": "The man hangs up the phone and looks at the woman, who points at him with a mix of disbelief and a smile. He gestures with his hands in response."
+        }
+      ]
+    },
+    {
+      "video_id": "7515966989106482463",
+      "category": "Sports",
+      "file": "videos/7515966989106482463.mp4",
+      "duration": 31.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A young boy in a white baseball helmet, navy blue shirt, and white pants walks towards the batter's box, holding a wooden baseball bat over his shoulder. He is seen from behind."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The boy, still holding the bat, walks past a baseball catcher in a red uniform and protective gear, who is adjusting his helmet. An umpire in a white shirt and grey pants stands nearby."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 15.0,
+          "visual_description": "The boy, now at home plate, faces the pitcher, holding the bat up in a ready position. The catcher crouches behind him."
+        },
+        {
+          "idx": 4,
+          "start": 15.0,
+          "end": 20.0,
+          "visual_description": "The boy swings the bat at a pitched ball. After making contact, he drops the bat and starts running towards first base. The catcher begins to move."
+        },
+        {
+          "idx": 5,
+          "start": 20.0,
+          "end": 25.0,
+          "visual_description": "The boy runs swiftly across the infield grass towards first base. The catcher is also running, and another player is visible in the background."
+        },
+        {
+          "idx": 6,
+          "start": 25.0,
+          "end": 31.0,
+          "visual_description": "The boy runs joyfully towards first base, smiling. A coach or teammate high-fives him as he passes."
+        }
+      ]
+    },
+    {
+      "video_id": "7539423996324875551",
+      "category": "Technology",
+      "file": "videos/7539423996324875551.mp4",
+      "duration": 62.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 11.0,
+          "visual_description": "A man with a mustache and a buzz cut is looking directly at the camera and talking, his expression is neutral."
+        },
+        {
+          "idx": 2,
+          "start": 11.0,
+          "end": 25.0,
+          "visual_description": "The man is still looking at the camera, talking and gesturing slightly with his right hand, his expression becoming more engaged."
+        },
+        {
+          "idx": 3,
+          "start": 25.0,
+          "end": 33.0,
+          "visual_description": "The man is looking at the camera, mimicking a surprised and embarrassed expression, covering his mouth with his hand, then holding up five fingers and then two fingers."
+        },
+        {
+          "idx": 4,
+          "start": 33.0,
+          "end": 45.0,
+          "visual_description": "The man is looking at the camera, making a thumbs-up gesture and talking, his expression serious, then looking around."
+        },
+        {
+          "idx": 5,
+          "start": 45.0,
+          "end": 53.0,
+          "visual_description": "The man is looking at the camera, talking with wide eyes and an exaggerated expression, making hand gestures, including holding up five fingers then two fingers, and making a fist."
+        },
+        {
+          "idx": 6,
+          "start": 53.0,
+          "end": 62.0,
+          "visual_description": "The man is looking at the camera, talking with a wide-eyed expression and slightly furrowed brow, his mouth slightly open."
+        }
+      ]
+    },
+    {
+      "video_id": "7212631568941157638",
+      "category": "Daily Life",
+      "file": "videos/7212631568941157638.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A hand holds an empty green plastic bottle, cut at the bottom, over a frying pan filled with oil and raw potato fries. The hand's fingers are inserted into the bottle's opening."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "The hand, with its lower arm now inside the green plastic bottle, uses a fork to stir the potato fries cooking in the hot oil within the frying pan."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "Two hands, both with their lower arms inside separate green plastic bottles, are positioned over the frying pan. One hand uses a fork to crack an egg into the oil, while the other hand uses a fork to continue stirring the fries."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "A hand, with its lower arm inside a green plastic bottle, uses a fork to stir the potato fries and the cooking egg in the frying pan."
+        }
+      ]
+    },
+    {
+      "video_id": "7558626971681377549",
+      "category": "Relationship",
+      "file": "videos/7558626971681377549.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man with a beard, wearing a grey tank top, is seated behind a woman with long dark hair, wearing a black off-shoulder dress with colorful embroidery. The man has his arms around the woman, who is smiling and looking at him."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The man is still embracing the woman, who is now leaning her head back on his shoulder and smiling contentedly."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The woman turns her head slightly to look at the man, who is looking intently at her. Her hands are clasped in front of her."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 11.0,
+          "visual_description": "The man's expression is serious as he continues to embrace the woman. The woman has turned to face him more directly."
+        },
+        {
+          "idx": 5,
+          "start": 11.0,
+          "end": 13.0,
+          "visual_description": "The woman has now fully turned her body and is sitting on the man's lap, looking at him with a mischievous expression. The man looks surprised and uncomfortable."
+        }
+      ]
+    },
+    {
+      "video_id": "7560452376943955231",
+      "category": "Anime & Comics",
+      "file": "videos/7560452376943955231.mp4",
+      "duration": 35.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A hand uses a paintbrush to add a dark red color to the neck and mouth area of a sketched portrait. The portrait is of a person with long hair and facial piercings, wearing multiple layered necklaces."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 19.0,
+          "visual_description": "The hand continues to paint, adding dark red color to the forehead and hair of the sketched portrait. The facial features and necklaces are now partially colored in shades of red."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 22.0,
+          "visual_description": "The camera shows the completed colored drawing. The person in the portrait has long, dark red hair, red-colored skin on the neck and face, and white eyes. They wear several layered pearl necklaces."
+        },
+        {
+          "idx": 4,
+          "start": 22.0,
+          "end": 30.0,
+          "visual_description": "Blood splatter effects are added to the drawing. Red drips run down from the hair and face, and red splatters appear around the head on the white paper."
+        },
+        {
+          "idx": 5,
+          "start": 30.0,
+          "end": 35.0,
+          "visual_description": "The finished drawing is shown, depicting a person with blood-red hair, pale skin, white eyes, and fangs, with blood dripping from their eyes and chin, and splattered around their head."
+        }
+      ]
+    },
+    {
+      "video_id": "7507408890913393963",
+      "category": "Fitness & Health",
+      "file": "videos/7507408890913393963.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A muscular man with curly hair, shirtless and wearing hand wraps, walks towards a barbell in a squat rack in a home gym."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The man grips the barbell from the squat rack, positioning it behind his head and shoulders."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The man lifts the barbell overhead, holding it with fully extended arms, showcasing his back muscles."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "From an overhead perspective, the man presses the barbell upwards, his face showing exertion."
+        },
+        {
+          "idx": 5,
+          "start": 10.0,
+          "end": 12.0,
+          "visual_description": "The man carefully lowers the barbell back onto the squat rack."
+        },
+        {
+          "idx": 6,
+          "start": 12.0,
+          "end": 14.0,
+          "visual_description": "The man turns and walks away from the squat rack, displaying his back and shoulder muscles."
+        }
+      ]
+    },
+    {
+      "video_id": "7546281957668211998",
+      "category": "Family",
+      "file": "videos/7546281957668211998.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A blonde woman with her hair in a messy bun, wearing a light-colored t-shirt, looks directly at the camera and gestures with her right hand held up vertically."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "The blonde woman continues to look at the camera, now gesturing with both hands, moving them inward and outward to emphasize her words."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 13.0,
+          "visual_description": "The blonde woman, wearing a light-colored t-shirt and blue shorts, claps her hands together repeatedly and gestures emphatically towards the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7556197634948467982",
+      "category": "Society",
+      "file": "videos/7556197634948467982.mp4",
+      "duration": 67.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 9.0,
+          "visual_description": "A man with long dark hair is speaking directly to the camera, with an excited expression. Behind him is a legal document and an American flag."
+        },
+        {
+          "idx": 2,
+          "start": 9.0,
+          "end": 27.0,
+          "visual_description": "A man with long dark hair is speaking directly to the camera, with an excited expression. Behind him is a legal document and an American flag."
+        },
+        {
+          "idx": 3,
+          "start": 27.0,
+          "end": 47.0,
+          "visual_description": "A man with long dark hair is speaking directly to the camera, with an excited expression. Behind him is a legal document and an American flag."
+        },
+        {
+          "idx": 4,
+          "start": 47.0,
+          "end": 68.0,
+          "visual_description": "A man with long dark hair is speaking directly to the camera, with an excited expression. Behind him is a legal document and an American flag."
+        }
+      ]
+    },
+    {
+      "video_id": "7449414336809831702",
+      "category": "Outfit",
+      "file": "videos/7449414336809831702.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A man with dark hair, wearing a grey cap, white drawstring pants, and no shirt, stands holding up a black garment covered in silver glitter. The garment appears to be a top with multiple cutouts."
+        },
+        {
+          "idx": 999,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "A group of players in yellow and green jerseys gather in the endzone, celebrating their touchdown with high-fives and embraces."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "The man is now wearing a full outfit, including a glittery silver baseball cap, a sheer black fishnet and glitter bodysuit, a black fur coat, and multiple silver studded belts over dark pants. He stands confidently, making small movements."
+        }
+      ]
+    },
+    {
+      "video_id": "7460252912497806598",
+      "category": "Singing & Dancing",
+      "file": "videos/7460252912497806598.mp4",
+      "duration": 19.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A young woman with dark, wavy hair pulled back from her face is seated, wearing a dark hoodie. She sings with her eyes closed, her mouth open, and her head tilted slightly to the right. Her right hand is touching her chest."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "The young woman continues singing, her eyes still closed, head slightly raised, and her hands moving subtly near her chest."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 13.0,
+          "visual_description": "She sings with an emotional expression, eyes closed, and her head moving slightly. Her hands are gesticulating near her chest."
+        },
+        {
+          "idx": 4,
+          "start": 13.0,
+          "end": 19.0,
+          "visual_description": "The young woman continues to sing, her expression calm, eyes closed, and her hands resting near her chest."
+        }
+      ]
+    },
+    {
+      "video_id": "7570609227367058702",
+      "category": "Lipsync",
+      "file": "videos/7570609227367058702.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A young woman with long dark hair, wearing a white long-sleeved top, is smiling broadly and gesturing with her right hand, moving it up and down. She is in a dimly lit room with purple ambient lighting."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "The woman's expression becomes serious as she points with both hands towards the camera. She is in a dimly lit room with purple ambient lighting."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "The woman maintains a serious and intense expression while gesturing emphatically with both hands in front of her. She is in a dimly lit room with purple ambient lighting."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "The woman smiles widely again, bringing her hands together in front of her with palms facing, and looks directly at the camera. She is in a dimly lit room with purple ambient lighting."
+        }
+      ]
+    },
+    {
+      "video_id": "7096436487369067778",
+      "category": "Games",
+      "file": "videos/7096436487369067778.mp4",
+      "duration": 55.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A top-down view of a 16x16 block area in a Minecraft world. Initially, it shows grass and dirt. Over time, the top layers of dirt and grass are removed, revealing gray stone and brown dirt blocks beneath, forming a square pit that deepens."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 15.0,
+          "visual_description": "The square pit continues to deepen, showing more layers of gray stone. Scattered black coal ore and brown iron ore blocks become visible within the stone and dirt along the pit walls."
+        },
+        {
+          "idx": 3,
+          "start": 15.0,
+          "end": 25.0,
+          "visual_description": "The pit is now significantly deep. Patches of lighter colored stone, like diorite or calcite (white blocks), and greenish copper ore blocks are visible alongside the gray stone and brown dirt. The block removal continues to form an ever-deeper, clean square."
+        },
+        {
+          "idx": 4,
+          "start": 25.0,
+          "end": 35.0,
+          "visual_description": "The mining approaches the lowest levels of the chunk. Small clusters of light blue diamond ore blocks become visible amidst the gray stone at the very bottom of the deepening pit."
+        },
+        {
+          "idx": 5,
+          "start": 35.0,
+          "end": 55.0,
+          "visual_description": "The final layers of stone are completely removed, revealing the dark, flat bedrock layer across the entire 16x16 bottom of the chunk. The camera remains static, showing the completed, deep, empty square pit with bedrock at its base."
+        }
+      ]
+    },
+    {
+      "video_id": "7264441111601794309",
+      "category": "Food",
+      "file": "videos/7264441111601794309.mp4",
+      "duration": 20.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 8.0,
+          "visual_description": "A single-serving plastic cup containing a layered drink, with a red strawberry on top of white whipped cream, over a pink liquid at the bottom. The cup has a small label. The background is plain white."
+        },
+        {
+          "idx": 2,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "A grid of six images displaying different Milo-based drinks, each with ingredients listed. \"MILO\" is written vertically on the left side of the screen."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "A grid of six images displaying different smoothie drinks, each with ingredients listed. \"SMOOTHIE\" is written vertically on the left side of the screen. The background is yellow."
+        },
+        {
+          "idx": 4,
+          "start": 13.0,
+          "end": 16.0,
+          "visual_description": "A grid of six images displaying different yogurt drinks, each with ingredients listed. \"YOGURT\" is written vertically on the left side of the screen. The background is purple."
+        },
+        {
+          "idx": 5,
+          "start": 16.0,
+          "end": 18.0,
+          "visual_description": "A grid of six images displaying different coffee drinks, each with ingredients listed. \"COFFEE\" is written vertically on the left side of the screen. The background is yellow."
+        },
+        {
+          "idx": 6,
+          "start": 18.0,
+          "end": 21.0,
+          "visual_description": "A grid of six images displaying different tea drinks, each with ingredients listed. \"TEA\" is written vertically on the left side of the screen. The background is dark blue."
+        }
+      ]
+    },
+    {
+      "video_id": "7558939425124683030",
+      "category": "Beauty Care",
+      "file": "videos/7558939425124683030.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A close-up shot focuses on the right side of a young woman's face, highlighting her eye, cheek, and part of her mouth. Her skin appears hydrated and radiant. She has long eyelashes and a small stud earring in her ear."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 11.0,
+          "visual_description": "A light green serum bottle with a dropper top is initially shown on a white vanity table, surrounded by blurred cosmetic items. A hand with dark red polished nails then picks up the bottle and squeezes the dropper, releasing a drop of the green serum back into the bottle."
+        }
+      ]
+    },
+    {
+      "video_id": "7537497059037826359",
+      "category": "Cars",
+      "file": "videos/7537497059037826359.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A person wearing a black hoodie and helmet walks across a well-lit gas station at night, approaching a gas pump. Several other gas pumps are visible in the background, along with a black motorcycle parked near one of the pumps."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 6.0,
+          "visual_description": "The person in the black hoodie and helmet is now sitting on the ground next to a gas pump, with their black motorcycle parked nearby. The gas station is still brightly lit at night."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 10.0,
+          "visual_description": "The person stands up from the ground and approaches the gas pump next to their black motorcycle, preparing to refuel."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "The person is standing by the gas pump and their motorcycle, seemingly in the process of fueling the bike."
+        }
+      ]
+    },
+    {
+      "video_id": "7252117494465301803",
+      "category": "Drama",
+      "file": "videos/7252117494465301803.mp4",
+      "duration": 58.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 22.0,
+          "visual_description": "A woman with short blonde hair and clear-framed glasses talks to the camera. The top half of the screen displays an aerial view of a playground with various colorful structures like slides, swings, and climbing frames, set on a woodchip surface surrounded by green grass and trees."
+        },
+        {
+          "idx": 2,
+          "start": 22.0,
+          "end": 25.0,
+          "visual_description": "The woman holds up a book with a dark cover and colorful letters spelling 'Playground' in reverse. A wall with a cow-themed poster is visible in the background."
+        },
+        {
+          "idx": 3,
+          "start": 25.0,
+          "end": 45.0,
+          "visual_description": "The woman is again talking to the camera, with the aerial view of the playground still in the top half of the screen. She briefly holds up the book again towards the end of the segment."
+        },
+        {
+          "idx": 4,
+          "start": 45.0,
+          "end": 48.0,
+          "visual_description": "The woman is now in a different indoor setting, looking directly at the camera. The background shows a light-colored ceiling with a fan and window blinds."
+        },
+        {
+          "idx": 5,
+          "start": 48.0,
+          "end": 51.0,
+          "visual_description": "The camera quickly pans down to show a person's hand holding open the 'Playground' book on a white kitchen counter next to a sink with a dish soap bottle. The camera then quickly pans back up to the woman's face."
+        },
+        {
+          "idx": 6,
+          "start": 51.0,
+          "end": 58.0,
+          "visual_description": "The woman is again shown indoors, talking to the camera with a subtle smile, then a more serious expression. The same indoor background is visible."
+        }
+      ]
+    },
+    {
+      "video_id": "7432768073469283590",
+      "category": "Animals",
+      "file": "videos/7432768073469283590.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A small white fluffy dog sits on a wooden floor in a hallway, looking directly at the camera."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "The same white fluffy dog, now appearing slightly larger, sits on the wooden floor in the same hallway, looking directly at the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7542317631538220296",
+      "category": "Shows",
+      "file": "videos/7542317631538220296.mp4",
+      "duration": 20.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man stands at a kitchen sink, first looking down, then looking up to his right."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 6.0,
+          "visual_description": "The man stands in a living room, looking towards a TV mounted on the wall where an animated show is playing."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 10.0,
+          "visual_description": "The man sits on a sofa with two young girls, all watching something off-screen. He holds a large metal bowl and eats popcorn."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 19.0,
+          "visual_description": "The man, wearing a purple wig, colorful crop top, and camouflage shorts, dances energetically with two young girls in costumes. They are all looking towards the viewer."
+        }
+      ]
+    },
+    {
+      "video_id": "7542434944170069261",
+      "category": "Education",
+      "file": "videos/7542434944170069261.mp4",
+      "duration": 6.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young child sleeps peacefully in a bed, covered by a green and white patterned blanket, with a red patterned pillow. A phone rests beside them."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "The child wakes up, stretches, sits up, and picks up the phone, looking at it with an inquisitive expression."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 86
+}

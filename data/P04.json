@@ -1,0 +1,635 @@
+{
+  "participant": "P04",
+  "videos": [
+    {
+      "video_id": "7523096836870049080",
+      "category": "Beauty Care",
+      "file": "videos/7523096836870049080.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A close-up shows a finger with a clear nail that has a dark green spot in the center, surrounded by a yellowish-green area. Another finger is visible to the right."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "A person uses their finger to peel off a lifted fake nail, revealing the healthy natural nail underneath."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "A finger rests on a white textured surface as a wooden cuticle pusher is used to gently clean around the base of the nail."
+        }
+      ]
+    },
+    {
+      "video_id": "7055692631493528878",
+      "category": "Animals",
+      "file": "videos/7055692631493528878.mp4",
+      "duration": 13.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A black dog runs across a dirt ground towards a person lying still on their back in a police uniform."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 8.0,
+          "visual_description": "The black dog, wearing a harness, stands over the person's chest and uses its front paws to repeatedly push down on the person's chest."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 13.0,
+          "visual_description": "The dog pauses its compressions, lowers its head to the person's face as if checking for breath, then lifts its head and resumes pressing its paws on the person's chest."
+        }
+      ]
+    },
+    {
+      "video_id": "7520060636282227998",
+      "category": "Singing & Dancing",
+      "file": "videos/7520060636282227998.mp4",
+      "duration": 35.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young woman with brown hair, wearing a dark top, plays an acoustic guitar and sings, looking directly at the camera. A white wall adorned with artificial ivy vines is visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 13.0,
+          "visual_description": "The young woman continues to play the acoustic guitar and sing, maintaining her gaze towards the camera. Artificial ivy vines decorate the white wall behind her."
+        },
+        {
+          "idx": 3,
+          "start": 13.0,
+          "end": 21.0,
+          "visual_description": "The young woman continues her performance, strumming the guitar and singing into the camera. The background remains a white wall covered in artificial ivy."
+        },
+        {
+          "idx": 4,
+          "start": 21.0,
+          "end": 25.0,
+          "visual_description": "The young woman is still playing the acoustic guitar and singing. She is framed against a white wall with ivy decorations, looking straight ahead."
+        },
+        {
+          "idx": 5,
+          "start": 25.0,
+          "end": 32.0,
+          "visual_description": "The young woman persists in playing her acoustic guitar and singing, with the white wall and artificial ivy providing the background. Her focus is on the camera."
+        },
+        {
+          "idx": 6,
+          "start": 32.0,
+          "end": 36.0,
+          "visual_description": "The young woman continues to play the acoustic guitar and sing, concluding the song while looking into the camera. The white wall with ivy remains behind her."
+        }
+      ]
+    },
+    {
+      "video_id": "7445376384500763935",
+      "category": "Technology",
+      "file": "videos/7445376384500763935.mp4",
+      "duration": 16.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A young woman is sitting in a car, looking directly at the camera while holding a teal flip phone, opening and closing it. Sunlight casts shadows on her face."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 10.0,
+          "visual_description": "A close-up shot shows a hand holding the teal Samsung flip phone, first showing its keypad and screen, then flipping it open and closed to reveal the camera on the back."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 16.0,
+          "visual_description": "A hand holds a smaller, pink Motorola flip phone, pressing buttons on its keypad. The phone is then turned to reveal the 'TRACFONE' branding on its back."
+        }
+      ]
+    },
+    {
+      "video_id": "7501250014665067777",
+      "category": "Comedy",
+      "file": "videos/7501250014665067777.mp4",
+      "duration": 19.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A person dressed as Gru, with a bald cap and a prominent nose prosthetic, sits on a beige sofa, wearing a black blazer and a striped scarf. They hold a wine glass and look down."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "The person dressed as Gru looks up. The camera pans to the left, showing a person in a full orange bodysuit, resembling the Lorax, with an exaggerated belly and an orange fluffy tree prop, walking into the living room from a hallway."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "A person in a costume resembling a centaur, with the upper body dressed in a black suit, red vest, and bow tie, and the lower body appearing as a grey horse-like torso with four legs, walks from outside through a glass door into the living room. They hold a white cup and look around."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 18.0,
+          "visual_description": "A close-up shot of a person dressed as Megamind. Their face is painted blue, they have drawn eyebrows and a goatee, and they wear a large, round, blue headpiece and a dark cape with geometric patterns. They look around and offer a slight smile."
+        }
+      ]
+    },
+    {
+      "video_id": "7545470923390946574",
+      "category": "Family",
+      "file": "videos/7545470923390946574.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A woman in a black long-sleeve shirt and black pants stands in a bathroom, facing a sink and a mirror. She is gathering her long dark hair into a high ponytail using both hands. A small child, wearing a blue and red top, slowly peeks into the bathroom from behind the door on the left, looking up at the woman and smiling."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The woman turns her head slightly to her left, looking down at the child and smiling. She then turns back to the sink, bending slightly and picking up a white tube from the counter. The child stands beside her, looking up."
+        }
+      ]
+    },
+    {
+      "video_id": "7380416484448750891",
+      "category": "Drama",
+      "file": "videos/7380416484448750891.mp4",
+      "duration": 64.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 24.0,
+          "visual_description": "A woman with a digitally altered, extremely thin waist and large hips and chest, wearing a blue t-shirt and black leggings, stands in a living room. She smiles and gestures emphatically with her hands, which appear disproportionately large with long, bright orange nails. A white couch is visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 24.0,
+          "end": 26.0,
+          "visual_description": "The woman leans forward quickly, then quickly stands upright again, laughing. Her hands are on her chest. Her figure is still digitally altered."
+        },
+        {
+          "idx": 3,
+          "start": 26.0,
+          "end": 30.0,
+          "visual_description": "The woman stands upright, now holding a white patterned bowl with a spoon in her left hand. She gestures with her right hand. Her figure is still digitally altered."
+        },
+        {
+          "idx": 4,
+          "start": 30.0,
+          "end": 45.0,
+          "visual_description": "The woman holds the bowl in her left hand and a green and white container of parmesan cheese in her right hand. She smiles, laughs, and gestures with both items, then pours some cheese into the bowl. Her figure is still digitally altered."
+        },
+        {
+          "idx": 5,
+          "start": 45.0,
+          "end": 55.0,
+          "visual_description": "The woman stands upright, holding the bowl with the spoon in her left hand. She gestures enthusiastically with her right hand, smiling and moving her body. Her figure is still digitally altered."
+        },
+        {
+          "idx": 6,
+          "start": 55.0,
+          "end": 64.0,
+          "visual_description": "The woman continues to hold the bowl and spoon. She gestures to her left as if picking something up, then brings her hands together to hold an invisible large cup, pretending to drink from it. She then continues to gesture and talk, smiling. Her figure is still digitally altered."
+        }
+      ]
+    },
+    {
+      "video_id": "7107751495185075499",
+      "category": "Relationship",
+      "file": "videos/7107751495185075499.mp4",
+      "duration": 22.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A static shot of a white nightstand with a lamp and a small wooden box featuring a red pixelated heart, positioned near a window revealing green foliage outside."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 15.0,
+          "visual_description": "A close-up of the wooden box on the nightstand with a red pixelated heart on its side, which animates slightly, as a hand gestures towards it."
+        },
+        {
+          "idx": 3,
+          "start": 15.0,
+          "end": 17.0,
+          "visual_description": "A hand lifts the wooden box from the nightstand, revealing a small screen on its underside connected by a flexible metallic arm."
+        },
+        {
+          "idx": 4,
+          "start": 17.0,
+          "end": 22.0,
+          "visual_description": "The screen on the underside of the wooden box is now visible, displaying an animation of a claw machine grabbing a pixelated red heart, with the text \"I feel so lucky to have you in my life\" displayed on it."
+        }
+      ]
+    },
+    {
+      "video_id": "7246057413135142190",
+      "category": "Anime & Comics",
+      "file": "videos/7246057413135142190.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "The video displays a montage of anime scenes. It begins with a character seen from behind, followed by a lush forest, and then a close-up of a determined-looking samurai-like character's face."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "A male anime character with dark hair and a wide grin looks towards the viewer. This is followed by a blurry shot of green foliage, and then a detailed close-up of a character's intense eye."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "A character holding a bow looks over a vast, misty landscape with forests in the distance. This transitions to a blurry shot of two figures against a bright blue sky filled with white clouds."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "A character wearing goggles and a cap looks downwards, with an older man standing in the background. The scene then shifts to a close-up of a hand reaching towards a weapon secured at the hip."
+        },
+        {
+          "idx": 5,
+          "start": 11.0,
+          "end": 14.0,
+          "visual_description": "A character runs through a city, then looks up and holds a phone to his ear. The final scene shows the male character standing alongside a female character with pink hair."
+        }
+      ]
+    },
+    {
+      "video_id": "7531102962916052237",
+      "category": "Daily Life",
+      "file": "videos/7531102962916052237.mp4",
+      "duration": 21.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man in a straw hat and orange shirt uses a rake to spread wet concrete on a construction site, while another man in a red shirt is visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "Two construction workers, one in a red shirt and another in a neon green shirt, use a long wooden board to smooth and level a large section of wet concrete."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "A worker in a neon green shirt continues to level the concrete with a long wooden board, while another worker in an orange shirt uses a rake to spread additional concrete ahead of him."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 13.0,
+          "visual_description": "The worker in the orange shirt continues to rake and distribute concrete, while the worker in the neon green shirt carefully pulls the leveling board across the freshly spread concrete."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 20.0,
+          "visual_description": "A worker in a neon green shirt bends over, using a long wooden board to meticulously smooth and level the wet concrete surface near the edge of the paved area, with another worker in a red shirt assisting by holding the other end of the board."
+        }
+      ]
+    },
+    {
+      "video_id": "7538003978890611990",
+      "category": "Lipsync",
+      "file": "videos/7538003978890611990.mp4",
+      "duration": 17.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A radiant white outlined star appears and slowly grows in the center of a black screen before fading out."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "A sleek, dark red sports car, seen from the rear, speeds along a multi-lane highway under a bright, cloudy sky. Trees and industrial buildings are visible on the sides of the road."
+        },
+        {
+          "idx": 999,
+          "start": 7.0,
+          "end": 11.0,
+          "visual_description": "The child runs crying across the floor and embraces the woman, who is now sitting on a couch and smiles while hugging the child back."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 11.0,
+          "visual_description": "The dark red sports car continues along the highway, passing beneath a large concrete overpass. The road curves slightly, and other vehicles are visible in the distance."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 17.0,
+          "visual_description": "The dark red sports car maintains its speed on the highway, with its red tail lights glowing prominently. Other traffic is visible further down the road."
+        }
+      ]
+    },
+    {
+      "video_id": "7528094913460768055",
+      "category": "Education",
+      "file": "videos/7528094913460768055.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A person in a white lab coat wearing gloves is standing behind a white table, holding a white rectangular block. A blue tarp and flags are visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "A hand pours a handful of small metal screws into an open microwave oven. The screws fall into the bottom of the microwave."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 7.0,
+          "visual_description": "A clear liquid is poured into a clear glass containing metal screws. The screws appear to be suspended in the liquid."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 11.0,
+          "visual_description": "A person wearing gloves pours a clear liquid from a small beaker into a larger beaker already containing a yellow liquid. As the clear liquid mixes, it causes the solution to glow bright blue before settling into a lighter blue-green hue."
+        }
+      ]
+    },
+    {
+      "video_id": "7513964025399610630",
+      "category": "Society",
+      "file": "videos/7513964025399610630.mp4",
+      "duration": 22.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 8.0,
+          "visual_description": "The screen displays \"Pathetic - Society\" in white text at the center, above an animated horizontal audio waveform on a white background."
+        },
+        {
+          "idx": 2,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "The screen displays \"Pathetic - Society\" in white text at the center, above an animated horizontal audio waveform on a black background."
+        },
+        {
+          "idx": 3,
+          "start": 12.0,
+          "end": 22.0,
+          "visual_description": "The screen displays \"Pathetic - Society\" in white text at the center, above an animated horizontal audio waveform on a white background."
+        }
+      ]
+    },
+    {
+      "video_id": "7405278533607542021",
+      "category": "Outfit",
+      "file": "videos/7405278533607542021.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A person holds up a vibrant pink, sequined garment, displaying its shimmering texture and layered, wavy design against a white background with a branded bag."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "The camera shifts to show the back of the pink sequined garment, highlighting a delicate criss-cross lace-up closure. A white branded bag is visible in the background."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 10.0,
+          "visual_description": "The person carefully lays the pink sequined garment flat on a white surface, smoothing it out before beginning to fold it."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "The person finishes folding the pink sequined garment and places it neatly inside a white shopping bag with a prominent logo."
+        }
+      ]
+    },
+    {
+      "video_id": "7504613595708198166",
+      "category": "Games",
+      "file": "videos/7504613595708198166.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A first-person view shows a player character lying on the ground, indicating they are downed. Another player character, clad in purple and pink armor, stands nearby holding a rifle. A green medical cross icon is visible on the ground."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "Two player characters, one in orange and the other in purple armor, are seen from a third-person perspective. They are performing a synchronized dance emote in front of large shipping containers, with red heart graphics appearing around them."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "A first-person view shows the player holding an assault rifle, moving through a room with white tiled walls and metal counters. Another player character in purple armor briefly appears. The view then shifts to the player looking over a ledge into a bathroom area, where the purple player character is also seen peeking."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 16.0,
+          "visual_description": "The player runs along a paved street in an outdoor industrial setting, viewed from a first-person perspective. The purple-armored player character is running a short distance ahead on the left side of the street, with industrial buildings and a large crane visible in the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7449932005157932334",
+      "category": "Food",
+      "file": "videos/7449932005157932334.mp4",
+      "duration": 29.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 10.0,
+          "visual_description": "A person's hands are shown carefully slicing into a large, golden-brown Beef Wellington on a dark cutting board with a knife while holding it steady with tongs. The pastry is flaky and has a crosshatch pattern, with fresh herbs on top."
+        },
+        {
+          "idx": 2,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "The person continues to slice through the Beef Wellington, and as the knife opens the pastry, the perfectly cooked, pink center of the beef and the dark mushroom layer become visible."
+        },
+        {
+          "idx": 3,
+          "start": 14.0,
+          "end": 28.0,
+          "visual_description": "The Beef Wellington is now cut into two halves, lying on the dark cutting board, showcasing its perfectly medium-rare pink beef center, surrounded by the dark mushroom duxelles and golden-brown pastry."
+        }
+      ]
+    },
+    {
+      "video_id": "7536609216534940983",
+      "category": "Sports",
+      "file": "videos/7536609216534940983.mp4",
+      "duration": 7.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A baseball player in a light blue jersey and white pants stands on a dirt field, holding a baseball bat, looking forward. He then swings the bat and runs forward."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "A baseball player in a maroon shirt and baseball cap, with face paint, stands at night on a field, framed by a circular view. He holds a red object, extends his arm, and then throws it towards the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7132591366844075307",
+      "category": "Fitness & Health",
+      "file": "videos/7132591366844075307.mp4",
+      "duration": 35.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A muscular man with curly hair and a mustache, wearing a black tank top and red pants, stands sideways in front of a mirror, flexing his bicep and shoulder while holding a phone."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 11.0,
+          "visual_description": "The man sits on a weight machine in a gym, pressing two handles upwards over his head, then lowering them to his shoulders, repeatedly."
+        },
+        {
+          "idx": 3,
+          "start": 11.0,
+          "end": 19.0,
+          "visual_description": "The man stands next to a cable machine, holding a handle with one hand and performing lateral raises, extending his arm out to the side."
+        },
+        {
+          "idx": 4,
+          "start": 19.0,
+          "end": 28.0,
+          "visual_description": "The man sits on a bench, holding a heavy dumbbell and performing bicep curls, first with a supinated grip and then switching to hammer curls."
+        },
+        {
+          "idx": 5,
+          "start": 28.0,
+          "end": 35.0,
+          "visual_description": "The man stands with his back to the camera, facing a cable machine, and performs cross-body cable extensions, pulling the handles downwards and across his body."
+        }
+      ]
+    },
+    {
+      "video_id": "7536096313448975646",
+      "category": "Cars",
+      "file": "videos/7536096313448975646.mp4",
+      "duration": 24.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 14.0,
+          "visual_description": "A person with tattooed hands is adjusting the chin strap of a white motorcycle helmet worn by another person. Both individuals are wearing black attire, and the helmet has a dark visor."
+        },
+        {
+          "idx": 2,
+          "start": 14.0,
+          "end": 20.0,
+          "visual_description": "Two individuals on an orange motorcycle are at a gas station. The driver, wearing a white helmet and white pants, is leaning forward to fill the tank. The passenger, in a black outfit and white helmet, is seated behind the driver."
+        },
+        {
+          "idx": 3,
+          "start": 20.0,
+          "end": 25.0,
+          "visual_description": "The driver of the motorcycle stands up from the bike and turns to face the passenger. They both then step off the motorcycle and walk away from the gas pump."
+        }
+      ]
+    },
+    {
+      "video_id": "7501393772694080811",
+      "category": "Shows",
+      "file": "videos/7501393772694080811.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "The Disney logo animates on a white background, revealing 'Disney Channel'. A blue, furry creature resembling Stitch crawls into view from the right, stopping in front of the logo with its large ears perked up."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "A close-up shot of Stitch shows its pink tongue quickly licking its white furry chest. Stitch then shifts to a wide, toothy grin, sitting upright."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 12.0,
+          "visual_description": "A detailed sandcastle stands by the ocean. Stitch's furry blue hand descends from above and smashes the sandcastle, sending sand flying. Stitch emerges, standing in the sand with a grin, then hops and jumps, opening its mouth wide, before settling down on a white surface."
+        },
+        {
+          "idx": 4,
+          "start": 12.0,
+          "end": 15.0,
+          "visual_description": "Stitch sits on a white surface, looking at the viewer with a big smile."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 78
+}

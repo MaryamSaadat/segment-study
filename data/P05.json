@@ -1,0 +1,671 @@
+{
+  "participant": "P05",
+  "videos": [
+    {
+      "video_id": "7474415002317753616",
+      "category": "Outfit",
+      "file": "videos/7474415002317753616.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A grid of ten pairs of various shoes, including work boots, casual clogs, and athletic sneakers of different brands and colors, is displayed against a white background."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "A grid of ten pairs of various shoes, including work boots, casual clogs, and athletic sneakers of different brands and colors, is displayed against a white background."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "A grid of ten pairs of various shoes, including work boots, casual clogs, and athletic sneakers of different brands and colors, is displayed against a white background."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "A grid of ten pairs of various shoes, including work boots, casual clogs, and athletic sneakers of different brands and colors, is displayed against a white background."
+        },
+        {
+          "idx": 5,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "A grid of ten pairs of various shoes, including work boots, casual clogs, and athletic sneakers of different brands and colors, is displayed against a white background."
+        },
+        {
+          "idx": 6,
+          "start": 13.0,
+          "end": 15.0,
+          "visual_description": "A grid of ten pairs of various shoes, including work boots, casual clogs, and athletic sneakers of different brands and colors, is displayed against a white background."
+        }
+      ]
+    },
+    {
+      "video_id": "7456943372209589546",
+      "category": "Comedy",
+      "file": "videos/7456943372209589546.mp4",
+      "duration": 65.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 10.0,
+          "visual_description": "Two men are in a room. One man, wearing a white t-shirt, leans forward abruptly, then throws his head back laughing. The other man, with dreadlocks and wearing a striped t-shirt, watches and also laughs."
+        },
+        {
+          "idx": 2,
+          "start": 10.0,
+          "end": 15.0,
+          "visual_description": "A close-up of a young woman with light brown hair and braces. She smiles, then covers her mouth with her hand, trying to suppress laughter, but her shoulders shake with amusement."
+        },
+        {
+          "idx": 3,
+          "start": 15.0,
+          "end": 26.0,
+          "visual_description": "A man wearing a bandana over his red hair, headphones, and a black t-shirt, sits in a chair. He bursts into a loud, high-pitched laugh, throwing his head back and hitting his legs. He leans forward then sits back, continuing to laugh heartily."
+        },
+        {
+          "idx": 4,
+          "start": 26.0,
+          "end": 41.0,
+          "visual_description": "Two men are seated. One man, wearing a pink durag and a black t-shirt that appears wet, laughs intensely, eventually causing him to fall out of his chair. He pulls the chair down with him and then struggles to get back into it while still laughing. The other man next to him is also seen laughing."
+        },
+        {
+          "idx": 5,
+          "start": 41.0,
+          "end": 45.0,
+          "visual_description": "A young man with short dark hair, wearing a galaxy-print shirt and earbuds, looks directly at the camera. He laughs loudly with his mouth wide open, his eyes crinkling and head tilted back."
+        },
+        {
+          "idx": 6,
+          "start": 45.0,
+          "end": 55.0,
+          "visual_description": "A woman in a military-style uniform sits at a desk in front of a computer. She looks at the camera and laughs loudly, leaning back and forth in her chair, clapping her hands together, and gesturing excitedly with her arms."
+        },
+        {
+          "idx": 7,
+          "start": 55.0,
+          "end": 65.0,
+          "visual_description": "Two men in suits stand on a stage with a blue background. The man on the left, in a tan suit, speaks and gestures, then laughs heartily and covers his face. The man on the right, in a blue suit, also laughs and covers his mouth. On a large screen behind them, a man in a light blue t-shirt is shown laughing with his mouth wide open."
+        }
+      ]
+    },
+    {
+      "video_id": "7494310018922089750",
+      "category": "Technology",
+      "file": "videos/7494310018922089750.mp4",
+      "duration": 23.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A black rectangular device, the \"Vobot Mini Dock,\" is shown in two settings: first, on a desk displaying time and music, and then held in hands displaying a menu with various app options."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 11.0,
+          "visual_description": "The device is shown on a desk next to a laptop, displaying time and then weather information for London. A person is typing on the laptop."
+        },
+        {
+          "idx": 3,
+          "start": 11.0,
+          "end": 19.0,
+          "visual_description": "The device displays time alongside stock market data for several companies, then shows a simpler numeric display while connected to a laptop."
+        },
+        {
+          "idx": 4,
+          "start": 19.0,
+          "end": 23.0,
+          "visual_description": "The device is again shown on a desk displaying time and music info, and then held in hands displaying a \"SETTINGS\" menu with different configuration categories."
+        }
+      ]
+    },
+    {
+      "video_id": "7467439265706773802",
+      "category": "Anime & Comics",
+      "file": "videos/7467439265706773802.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A young man is holding a large blank canvas with its blank side facing the camera, while looking directly at the viewer."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The man slowly rotates the canvas, revealing the other side, which is painted in a solid red color."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 11.0,
+          "visual_description": "The man holds up the large red canvas, which features a small figure of a person wearing a white hoodie and orange shoes, sitting on a dark shadow, looking upwards from the bottom center of the painting."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 14.0,
+          "visual_description": "The man rotates the canvas back to its blank side and then turns it away from the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7107259315655986478",
+      "category": "Family",
+      "file": "videos/7107259315655986478.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A woman stands next to a small child who is seated in a high chair at a kitchen counter, playing with items."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The woman quickly walks away and runs through a doorway, leaving the room, while a child's crying starts."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 11.0,
+          "visual_description": "The child, left alone in the high chair, looks at the camera, smiles, then starts crying and attempts to climb out of the high chair."
+        },
+        {
+          "idx": 4,
+          "start": 11.0,
+          "end": 14.0,
+          "visual_description": "The child runs crying across the floor and embraces the woman, who is now sitting on a couch and smiles while hugging the child back."
+        }
+      ]
+    },
+    {
+      "video_id": "7102656682542779694",
+      "category": "Games",
+      "file": "videos/7102656682542779694.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A first-person view in Minecraft shows a player building a brown wooden structure, placing brown and green dirt blocks around a window frame."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 6.0,
+          "visual_description": "A first-person view in Minecraft shows a player building the same structure, now placing dark black blocks around a window opening, with the sky visible above."
+        },
+        {
+          "idx": 3,
+          "start": 6.0,
+          "end": 10.0,
+          "visual_description": "A first-person view in Minecraft shows a player continuing to build the structure by placing a dirt block, then switches to placing a black block in the sky area."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 12.0,
+          "visual_description": "A full view of a pixelated brown capybara, made of Minecraft blocks, standing on green grass under a light blue sky."
+        }
+      ]
+    },
+    {
+      "video_id": "7544455303291587854",
+      "category": "Food",
+      "file": "videos/7544455303291587854.mp4",
+      "duration": 32.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "The video starts with text on a black screen. Then, a first-person view shows feet walking in a desert towards a pool of green liquid with ice cubes."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 8.0,
+          "visual_description": "A hand dips an empty glass mug into the pool of green liquid with ice cubes, which then fills up with the green drink. The camera shows the mug being lifted with the filled drink."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 15.0,
+          "visual_description": "A desert scene with a small pond of reddish-brown liquid with ice cubes, peach slices, and mint leaves. A hand dips an empty glass mug into the liquid, which then fills with the amber drink. The camera shows the mug being lifted with the filled drink."
+        },
+        {
+          "idx": 4,
+          "start": 15.0,
+          "end": 23.0,
+          "visual_description": "A desert scene with a small pond of dark red/brown fizzy liquid with ice cubes. A hand dips an empty glass mug into the liquid, which then fills with the dark brown fizzy drink. The camera shows the mug being lifted with the filled drink."
+        },
+        {
+          "idx": 5,
+          "start": 23.0,
+          "end": 31.0,
+          "visual_description": "A desert scene with palm trees and a small pond of clear liquid with many ice cubes. A hand dips an empty glass mug into the liquid, which then fills with clear water. The camera shows the mug being lifted with the filled drink."
+        }
+      ]
+    },
+    {
+      "video_id": "7444713701338352927",
+      "category": "Animals",
+      "file": "videos/7444713701338352927.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A white cat with blue eyes and a pink collar sits on a wooden floor, looking up and meowing loudly; a grey cat's head is visible in the upper right corner of the frame."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The white cat on the wooden floor stops meowing and looks to its left, then turns its head to look directly at the camera."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The white cat meows again, then turns its head to look towards the bottom right as the grey cat walks past in the foreground."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The white cat, wearing a pink collar, sits on the wooden floor, looking up and meowing repeatedly with its mouth open."
+        }
+      ]
+    },
+    {
+      "video_id": "7558154313638350102",
+      "category": "Singing & Dancing",
+      "file": "videos/7558154313638350102.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A laptop screen displays song lyrics with a red and orange gradient background. The line \"Twenty nine pearls in your kiss, a singing smile\" is highlighted in white."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "A laptop screen displays song lyrics with a red and orange gradient background. The line \"Coffee smell and lilac skin\" is now highlighted in white."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 14.0,
+          "visual_description": "A laptop screen displays song lyrics with a red and orange gradient background. The line \"Your flame in me\" is now highlighted in white."
+        }
+      ]
+    },
+    {
+      "video_id": "7506952889760517422",
+      "category": "Daily Life",
+      "file": "videos/7506952889760517422.mp4",
+      "duration": 10.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A construction worker in a safety vest and hard hat operates a tamping machine on a dirt construction site, facing away from the camera."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The construction worker turns to face the camera, wearing a hard hat, safety vest, and sunglasses, and smiles."
+        }
+      ]
+    },
+    {
+      "video_id": "7463782291802737953",
+      "category": "Relationship",
+      "file": "videos/7463782291802737953.mp4",
+      "duration": 62.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "An illustration shows a woman inside a birdcage. Text on screen reads, \"Signs of trauma you didn't know were signs...\""
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 19.0,
+          "visual_description": "An illustration of a smiling woman with hands pressed together, as if in gratitude or prayer. Text on screen describes signs of people-pleasing behavior."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 31.0,
+          "visual_description": "An illustration shows a man with hands clasped in front of an annoyed woman who has her hand up to stop him. Text on screen discusses apologizing when not at fault."
+        },
+        {
+          "idx": 999,
+          "start": 31.0,
+          "end": 41.0,
+          "visual_description": "A person's hands are shown carefully slicing into a large, golden-brown Beef Wellington on a dark cutting board with a knife while holding it steady with tongs. The pastry is flaky and has a crosshatch pattern, with fresh herbs on top."
+        },
+        {
+          "idx": 4,
+          "start": 31.0,
+          "end": 41.0,
+          "visual_description": "An illustration shows a woman looking to the side, and her reflection in a mirror shows her crying. Text on screen talks about struggling to accept compliments."
+        },
+        {
+          "idx": 5,
+          "start": 41.0,
+          "end": 53.0,
+          "visual_description": "An illustration shows a sad-looking boy with lines above his head indicating distress, casting a long shadow within a blue circle. Text on screen discusses difficulty remembering childhood."
+        },
+        {
+          "idx": 6,
+          "start": 53.0,
+          "end": 63.0,
+          "visual_description": "An illustration shows a woman with crossed arms and a worried expression, with lines above her head indicating distress, within a blue circle. Text on screen describes trust issues."
+        }
+      ]
+    },
+    {
+      "video_id": "7516205304510565654",
+      "category": "Shows",
+      "file": "videos/7516205304510565654.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A screen shows a reflection of a young man and woman kissing a mirror image of themselves, creating an illusion of two couples in a dance studio."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 5.0,
+          "visual_description": "The two main young men and women pull away from their reflections, starting to move their bodies to the rhythm. Blurry figures of other people move quickly in the background."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 11.0,
+          "visual_description": "The two main young men and women continue to dance in sync with their reflections in front of the mirror, performing arm movements, as multiple other dancers move rapidly across the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7356249827308522784",
+      "category": "Cars",
+      "file": "videos/7356249827308522784.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A dark, futuristic Lamborghini Vision GT car is seen from the rear, parked on a metallic ramp inside an open transport trailer. A person wearing a mask stands near the front of the car, visible in the trailer's opening."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 5.0,
+          "visual_description": "A close-up view focuses on the front-left wheel and intricate aerodynamic bodywork of the olive-green futuristic car, still positioned on the metallic ramp. Two individuals are crouching near the front, appearing to secure the car."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The futuristic olive-green Lamborghini Vision GT car is now off the trailer, parked on a patterned grey paved ground outdoors. The camera first shows its aggressive front, then pans to a rear view where its sharp, red taillights illuminate. A white pickup truck with a trailer is visible in the background."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "The futuristic olive-green Lamborghini Vision GT car is displayed on a clear, raised platform at an indoor auto show. Numerous attendees are gathered around, observing the vehicle."
+        },
+        {
+          "idx": 5,
+          "start": 10.0,
+          "end": 12.0,
+          "visual_description": "The camera offers a close-up view of the front-left side of the car, showcasing its unique hexagonal wheel design and the streamlined, olive-green body paneling."
+        },
+        {
+          "idx": 6,
+          "start": 12.0,
+          "end": 14.0,
+          "visual_description": "The camera provides a detailed look at the front of the car, emphasizing its distinctive LED headlights and the \"SS\" emblem below. It then shows the car from a wider front angle, with event attendees in the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7541214680803593485",
+      "category": "Education",
+      "file": "videos/7541214680803593485.mp4",
+      "duration": 20.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 12.0,
+          "visual_description": "A young boy wearing a backpack walks on a gravel path towards a yellow school bus that is parked with its door open."
+        },
+        {
+          "idx": 2,
+          "start": 12.0,
+          "end": 17.0,
+          "visual_description": "The boy steps onto the stairs and enters the yellow school bus through its open door."
+        },
+        {
+          "idx": 3,
+          "start": 17.0,
+          "end": 20.0,
+          "visual_description": "The boy is now fully inside the yellow school bus, visible near the driver's seat, with the door still open."
+        }
+      ]
+    },
+    {
+      "video_id": "7542645258836790559",
+      "category": "Drama",
+      "file": "videos/7542645258836790559.mp4",
+      "duration": 64.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 9.0,
+          "visual_description": "A woman with long dark hair, heavy eye makeup, and dark lipstick, wearing a strapless black top, stands indoors. Above her, two images of aliens are displayed: one on the left, a close-up of a grey alien head against a dark background, and one on the right, showing two grey aliens in a misty, dark forest setting."
+        },
+        {
+          "idx": 2,
+          "start": 9.0,
+          "end": 19.0,
+          "visual_description": "The woman continues speaking and gesturing with her hands. The two alien images remain in the top corners."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 33.0,
+          "visual_description": "The woman continues speaking, maintaining a serious expression."
+        },
+        {
+          "idx": 4,
+          "start": 33.0,
+          "end": 44.0,
+          "visual_description": "The woman continues to speak, using hand gestures to emphasize her points."
+        },
+        {
+          "idx": 5,
+          "start": 44.0,
+          "end": 59.0,
+          "visual_description": "The woman maintains her serious expression as she delivers more advice."
+        },
+        {
+          "idx": 6,
+          "start": 59.0,
+          "end": 64.0,
+          "visual_description": "The woman concludes her advice, making eye contact and gesturing with her hands."
+        }
+      ]
+    },
+    {
+      "video_id": "7567012544024415510",
+      "category": "Lipsync",
+      "file": "videos/7567012544024415510.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A young woman with blonde and brown hair stands in front of a mirror, holding a smartphone. She is wearing a dark brown, loose-fitting top and white pants with a dark belt. She looks at her reflection and speaks calmly."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The young woman dramatically opens her mouth wide and yells into the mirror, her face expressing distress as she slightly moves her head back."
+        }
+      ]
+    },
+    {
+      "video_id": "7439463167836622126",
+      "category": "Fitness & Health",
+      "file": "videos/7439463167836622126.mp4",
+      "duration": 26.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "The video opens with a 3D anatomical model of a female body from the back, highlighting muscles and fat deposits. It transitions to a hand opening a pomegranate to reveal its seeds, and then a young woman in pajamas is shown eating pomegranate seeds from a spoon."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "A large clock face, whose surface is made of pomegranate arils, displays the number '24'. This transitions to a gloved hand gently touching the silvery skin of a large fish. Finally, a glowing anatomical model illustrates the human circulatory system with red and blue vessels."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 14.0,
+          "visual_description": "The pomegranate aril clock face now shows the number '48'. This is followed by a glowing anatomical model of the human brain and spinal cord, depicting active neural connections with blue and orange light."
+        },
+        {
+          "idx": 4,
+          "start": 14.0,
+          "end": 18.0,
+          "visual_description": "An ornate hourglass with red sand flowing, containing small green plants and red berries at its base, is shown. It transitions to a 3D anatomical model of a female body from the front, indicating muscles and fat deposits on the chest and stomach. The final shot is a close-up of a young woman's face, showcasing smooth and radiant skin."
+        },
+        {
+          "idx": 5,
+          "start": 18.0,
+          "end": 22.0,
+          "visual_description": "The pomegranate aril clock face displays '14 DAYS'. This transitions to a 3D anatomical model of the female reproductive system within a translucent pelvic bone structure. The last visual in this segment is a wet cat in a bathtub, with water pouring onto its head from above."
+        },
+        {
+          "idx": 6,
+          "start": 22.0,
+          "end": 24.0,
+          "visual_description": "A young woman in a kitchen, wearing a tank top, is shown spooning frozen mixed berries from a clear plastic storage bag labeled 'COMPLETE HOME' into her mouth."
+        }
+      ]
+    },
+    {
+      "video_id": "7558506327304146184",
+      "category": "Beauty Care",
+      "file": "videos/7558506327304146184.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A woman applies a green face mask using a wooden stick and her hands, first to her face, then showing a bowl of the paste, and finally applying it to her arm."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "Close-up shots sequentially display clean and shiny body parts: a foot held by a hand, an armpit, knees, and thighs with black lace trim."
+        }
+      ]
+    },
+    {
+      "video_id": "7555928325986782519",
+      "category": "Society",
+      "file": "videos/7555928325986782519.mp4",
+      "duration": 17.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A delivery man on a small bicycle with a large black bag attached is seen facing a Border Patrol agent. The man is wearing a cap and brown jacket, gesturing with his hands while sitting on the bike. The agent is wearing a tactical uniform and mask."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The delivery man dismounts his bike rapidly and pushes off with one foot, attempting to pedal away. Two Border Patrol agents immediately begin to chase him, lunging forward."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "The delivery man cycles away on his bicycle down a street, followed by four Border Patrol agents running behind him. They are on a multi-lane road with a bike path. Tall city buildings line the background. Another cyclist briefly appears in the distance."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 17.0,
+          "visual_description": "The delivery man on the bicycle continues to flee, crossing a busy intersection. A group of seven Border Patrol agents are running closely behind him, navigating through the street traffic and pedestrians."
+        }
+      ]
+    },
+    {
+      "video_id": "7289422121699118378",
+      "category": "Sports",
+      "file": "videos/7289422121699118378.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A woman in a black outfit and high heels is dribbling a blue basketball in a driveway, then pauses holding the ball."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 7.0,
+          "visual_description": "The woman throws the blue basketball upwards; the camera follows it as it descends through a basketball hoop."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 84
+}

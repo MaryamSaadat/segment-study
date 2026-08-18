@@ -1,0 +1,707 @@
+{
+  "participant": "P01",
+  "videos": [
+    {
+      "video_id": "7575607087661681951",
+      "category": "Family",
+      "file": "videos/7575607087661681951.mp4",
+      "duration": 5.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A pregnant woman is lying on her side on a beige couch, wearing a pink long-sleeved outfit, gently touching her visible baby bump."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The woman is still lying on the couch, now with a newborn baby asleep on her stomach. The baby is wearing a white and floral patterned outfit."
+        }
+      ]
+    },
+    {
+      "video_id": "7529027982506183992",
+      "category": "Games",
+      "file": "videos/7529027982506183992.mp4",
+      "duration": 14.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 7.0,
+          "visual_description": "A cartoon character with dark hair and a dark shirt is displayed against a purple-pink background. A red circle is drawn around the character's head, and a Roblox character image is placed over the character's face."
+        },
+        {
+          "idx": 2,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "A Roblox character in red and black armor navigates a green, blocky landscape, moving towards and attacking a white, glowing enemy character, causing the enemy to fall."
+        },
+        {
+          "idx": 3,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "The red and black armored Roblox character runs on a red, blocky landscape and attacks another white, glowing enemy character, causing it to fall."
+        }
+      ]
+    },
+    {
+      "video_id": "7507800964024241439",
+      "category": "Daily Life",
+      "file": "videos/7507800964024241439.mp4",
+      "duration": 26.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A young woman in a gray shirt and white shorts wakes up in bed, sits up happily, and then gets out of bed to retrieve a black graduation gown and cap from a wall hook."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 7.0,
+          "visual_description": "The young woman, now in a white tank top and blue shorts, runs playfully down a well-lit hallway with wooden floors and a white banister on the left."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "The young woman, in a white sleeveless top, stands in front of a mirror and uses a hair styling tool on her long, straight dark hair, smiling at the camera."
+        },
+        {
+          "idx": 4,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The young woman is now wearing a square-neck, sleeveless red dress with a full, flowing skirt. She smiles and twirls, showing off the dress."
+        },
+        {
+          "idx": 5,
+          "start": 11.0,
+          "end": 15.0,
+          "visual_description": "The young woman, still in the red dress, holds two compact makeup palettes. She then opens one of them to reveal a large, colorful array of eyeshadows, blushes, and highlighters."
+        },
+        {
+          "idx": 6,
+          "start": 15.0,
+          "end": 25.0,
+          "visual_description": "The young woman is now dressed in a black graduation gown with a red stole, gold and black tassels, and holds a black graduation cap. She smiles, makes gestures with her hands, and poses excitedly, looking directly at the camera."
+        }
+      ]
+    },
+    {
+      "video_id": "7515097397035371807",
+      "category": "Animals",
+      "file": "videos/7515097397035371807.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 3.0,
+          "visual_description": "A small, sad-looking kitten with dark brown, black, and orange fur sits on a grey carpet. A pink blanket and book shelves are visible in the blurred background."
+        },
+        {
+          "idx": 2,
+          "start": 3.0,
+          "end": 8.0,
+          "visual_description": "A small, sad-looking kitten with grey, white, and orange fur sits on a grey carpet. Book shelves are visible in the blurred background."
+        }
+      ]
+    },
+    {
+      "video_id": "7452329202310794518",
+      "category": "Relationship",
+      "file": "videos/7452329202310794518.mp4",
+      "duration": 8.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A white screen is displayed with the text 'bro... (romantically)' in the center."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 8.0,
+          "visual_description": "A yellow emoji with a smug expression and blue eyes appears, holding a red rose in its mouth. The text 'bro... (romantically)' remains on screen."
+        }
+      ]
+    },
+    {
+      "video_id": "7486846022329699606",
+      "category": "Comedy",
+      "file": "videos/7486846022329699606.mp4",
+      "duration": 11.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 9.0,
+          "visual_description": "A person wearing a red baseball jersey stands in front of a glass shower door, spraying it with a cleaning bottle in their right hand and wiping it with a dark cloth in their left hand."
+        },
+        {
+          "idx": 2,
+          "start": 9.0,
+          "end": 11.0,
+          "visual_description": "The person slides the glass shower door open, steps away from the door, and then laughs widely."
+        }
+      ]
+    },
+    {
+      "video_id": "7543063250762616086",
+      "category": "Drama",
+      "file": "videos/7543063250762616086.mp4",
+      "duration": 9.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "A blonde woman with pigtails in a white knitted top is singing and dancing outdoors. She is then joined by a woman with braided hair wearing a light green crop top and denim skirt, also singing and dancing. Palm trees are visible in the background."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 9.0,
+          "visual_description": "The woman with braided hair is sitting cross-legged on a brown leather couch, holding a red microphone. She wears a black tank top and jeans. A record player and plants are in the background."
+        }
+      ]
+    },
+    {
+      "video_id": "7552962285711396126",
+      "category": "Society",
+      "file": "videos/7552962285711396126.mp4",
+      "duration": 43.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A man with a beard holds up a red and yellow energy drink can, standing inside a dimly lit restaurant with tables and other people blurred in the background."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "The same bearded man is in the foreground. In the background, a bald man with glasses and a blue shirt points his thumb to his chest while speaking, with a woman and another man visible behind him in the restaurant."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 10.0,
+          "visual_description": "A different man with a beard and dark short hair stands outdoors, holding the same red and yellow energy drink can. A large white bus is parked in the background. He is speaking directly to the camera."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 12.0,
+          "visual_description": "The screen is completely black."
+        },
+        {
+          "idx": 5,
+          "start": 12.0,
+          "end": 30.0,
+          "visual_description": "A third man with a beard and curly dark hair is sitting in a chair, looking directly at the camera. He is indoors, with a white desk, a black computer monitor, and a white headset visible in the background."
+        },
+        {
+          "idx": 6,
+          "start": 30.0,
+          "end": 32.0,
+          "visual_description": "The same man is sitting and looking at the camera. Two TikTok comments appear on the screen over his face."
+        },
+        {
+          "idx": 7,
+          "start": 32.0,
+          "end": 42.0,
+          "visual_description": "The same man is sitting and looking at the camera. A TikTok profile pop-up window with \"Following\", \"Followers\", and \"Likes\" numbers appears over his chest."
+        }
+      ]
+    },
+    {
+      "video_id": "7509605951964466450",
+      "category": "Education",
+      "file": "videos/7509605951964466450.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A young woman with long brown hair, wearing a black tank top and grey sweatpants, stands facing sideways, turning and posing for the camera."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "A top-down view of a white bowl filled with a fresh salad containing lettuce, diced tomatoes, and cucumber slices."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "A top-down view of a rustic brown bowl filled with sliced carrots and red bell peppers."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 13.0,
+          "visual_description": "A top-down view of a small rectangular foil container holding a lasagna dish with a golden-brown, cheesy top, placed on a white plate."
+        },
+        {
+          "idx": 5,
+          "start": 13.0,
+          "end": 16.0,
+          "visual_description": "A top-down view of a white plate with a black pattern, filled with a meal including cooked chicken pieces, broccoli florets, cucumber sticks, red bell pepper slices, and a side salad with lettuce and tomatoes."
+        }
+      ]
+    },
+    {
+      "video_id": "7536556840742571294",
+      "category": "Lipsync",
+      "file": "videos/7536556840742571294.mp4",
+      "duration": 64.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 13.0,
+          "visual_description": "A woman in a white two-piece outfit performs on a stage resembling a bedroom, engaging with a bedpost, dancing, and posing on the bed with an extended leg."
+        },
+        {
+          "idx": 2,
+          "start": 13.0,
+          "end": 26.0,
+          "visual_description": "A woman with long blonde hair, dressed in a black latex outfit, performs on a stage with several backup dancers, interacting and posing."
+        },
+        {
+          "idx": 999,
+          "start": 26.0,
+          "end": 38.0,
+          "visual_description": "The woman bends down to grip a barbell with large yellow and red weight plates, preparing to lift it."
+        },
+        {
+          "idx": 3,
+          "start": 26.0,
+          "end": 38.0,
+          "visual_description": "A woman with dark hair in pigtails and a futuristic silver outfit performs with several backup dancers, moving expressively and interacting with the group."
+        },
+        {
+          "idx": 4,
+          "start": 38.0,
+          "end": 51.0,
+          "visual_description": "A woman in a white tank top, blue baggy pants, and a red baseball cap performs on a stage designed like a workshop, dancing energetically, sliding across a table, and striking poses."
+        },
+        {
+          "idx": 5,
+          "start": 51.0,
+          "end": 64.0,
+          "visual_description": "A man dressed as Elsa from Frozen, wearing a blonde wig and a light blue gown, performs on a snowy stage with a castle in the background, dancing and making dramatic gestures as fake snow falls."
+        }
+      ]
+    },
+    {
+      "video_id": "7542305313655966989",
+      "category": "Technology",
+      "file": "videos/7542305313655966989.mp4",
+      "duration": 15.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A group of several white, featureless, humanoid figures are huddled together in the center, while a single figure sits by itself to the left, appearing sad or excluded."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "Several white humanoid figures stand in a circle, facing inwards, with one red humanoid figure in the center."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 7.0,
+          "visual_description": "On a gray textured background, five smiling white stick-figure-like humanoid figures stand together, while a single black stick-figure-like humanoid figure sits alone to the left, looking down."
+        },
+        {
+          "idx": 4,
+          "start": 7.0,
+          "end": 9.0,
+          "visual_description": "A group of five line-drawn female figures huddle together and smile, while a single line-drawn female figure stands alone to the right, looking sad."
+        },
+        {
+          "idx": 5,
+          "start": 9.0,
+          "end": 14.0,
+          "visual_description": "On a gray textured background, a group of five white stick-figure-like humanoid figures with angry expressions stand together, while a single black stick-figure-like humanoid figure stands alone to the left, looking sad."
+        }
+      ]
+    },
+    {
+      "video_id": "7522893842237000962",
+      "category": "Anime & Comics",
+      "file": "videos/7522893842237000962.mp4",
+      "duration": 60.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 9.0,
+          "visual_description": "An animated woman with long dark hair, wearing a red long-sleeved top and black shorts, poses next to a swimming pool. Her hair changes from dark to light, and a glowing light briefly appears on her chest before she adjusts her pose."
+        },
+        {
+          "idx": 2,
+          "start": 9.0,
+          "end": 19.0,
+          "visual_description": "An animated woman with short brown hair, wearing a gray and black superhero suit with a mask, is seen sitting on a red motorcycle. She briefly looks over her shoulder, and red streaks of light emanate from her back, before she poses on the motorcycle."
+        },
+        {
+          "idx": 3,
+          "start": 19.0,
+          "end": 29.0,
+          "visual_description": "An animated woman with long blonde hair, wearing a blue sleeveless dress with a high slit, poses against a gray wall. A white glowing effect appears around her chest."
+        },
+        {
+          "idx": 4,
+          "start": 29.0,
+          "end": 40.0,
+          "visual_description": "An animated muscular man with blonde hair, wearing a black and blue superhero suit with a mask, poses outdoors. A white glowing effect appears on his chest. He then turns to show his back and side profiles."
+        },
+        {
+          "idx": 5,
+          "start": 40.0,
+          "end": 49.0,
+          "visual_description": "An animated young boy with blonde hair, wearing a red and black superhero suit and mask, stands in a hallway. A yellow glowing effect appears around his feet. He looks sternly at the camera and then walks to the side."
+        },
+        {
+          "idx": 6,
+          "start": 49.0,
+          "end": 59.0,
+          "visual_description": "An animated Black man with a beard, wearing a blue and white superhero suit and goggles, stands on a rooftop with skyscrapers in the background. He points, and blue glowing sparks appear around him. He then raises his arm and smiles, with blue energy emanating from his feet."
+        }
+      ]
+    },
+    {
+      "video_id": "7521562388169084215",
+      "category": "Fitness & Health",
+      "file": "videos/7521562388169084215.mp4",
+      "duration": 12.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A person with dark hair tied up, wearing a black sports bra and shorts, is running on a treadmill in a gym. The camera is positioned behind and slightly below them, looking up. Another person is visible on a treadmill in the background. Bright fluorescent lights are on the ceiling."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 4.0,
+          "visual_description": "A person with dark hair tied up, wearing a black sports bra and shorts, is running on a treadmill in a gym. The camera is positioned behind and slightly below them, looking up. Another person is visible on a treadmill in the background. Bright fluorescent lights are on the ceiling."
+        },
+        {
+          "idx": 3,
+          "start": 4.0,
+          "end": 6.0,
+          "visual_description": "A person with dark hair tied up, wearing a black sports bra and shorts, is running on a treadmill in a gym. The camera is positioned behind and slightly below them, looking up. Another person is visible on a treadmill in the background. Bright fluorescent lights are on the ceiling."
+        },
+        {
+          "idx": 4,
+          "start": 6.0,
+          "end": 8.0,
+          "visual_description": "A person with dark hair tied up, wearing a black sports bra and shorts, is running on a treadmill in a gym. The camera is positioned behind and slightly below them, looking up. Another person is visible on a treadmill in the background. Bright fluorescent lights are on the ceiling."
+        },
+        {
+          "idx": 5,
+          "start": 8.0,
+          "end": 10.0,
+          "visual_description": "A person with dark hair tied up, wearing a black sports bra and shorts, is running on a treadmill in a gym. The camera is positioned behind and slightly below them, looking up. Another person is visible on a treadmill in the background. Bright fluorescent lights are on the ceiling."
+        },
+        {
+          "idx": 6,
+          "start": 10.0,
+          "end": 12.0,
+          "visual_description": "A person with dark hair tied up, wearing a black sports bra and shorts, is running on a treadmill in a gym. The camera is positioned behind and slightly below them, looking up. Another person is visible on a treadmill in the background. Bright fluorescent lights are on the ceiling."
+        }
+      ]
+    },
+    {
+      "video_id": "7556314753832914198",
+      "category": "Singing & Dancing",
+      "file": "videos/7556314753832914198.mp4",
+      "duration": 22.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 6.0,
+          "visual_description": "An aerial view of a dark blue-green river flowing through a narrow canyon, with large rocky formations on either side. The water is agitated, with small waves and foam."
+        },
+        {
+          "idx": 2,
+          "start": 6.0,
+          "end": 8.0,
+          "visual_description": "An aerial view of a vast, tranquil landscape featuring a wide river or lake surrounded by forested mountains under a cloudy sky. The water is calm and reflects the greenish-blue light."
+        },
+        {
+          "idx": 3,
+          "start": 8.0,
+          "end": 14.0,
+          "visual_description": "An aerial view looking down into a deep, narrow gorge where a powerful waterfall cascades into a river below. The water is a bright blue-green, contrasting with the dark, rocky cliff faces."
+        },
+        {
+          "idx": 4,
+          "start": 14.0,
+          "end": 18.0,
+          "visual_description": "An aerial view sweeps over a vast, alien-looking landscape of dark, craggy mountains and numerous interconnected bodies of water, resembling a network of lakes and fjords. The sky is a muted turquoise."
+        },
+        {
+          "idx": 5,
+          "start": 18.0,
+          "end": 22.0,
+          "visual_description": "An aerial view looking down a winding river or waterfall that cuts through a dark, rocky landscape. The water flows rapidly, creating white foam against the dark blue-green surface."
+        }
+      ]
+    },
+    {
+      "video_id": "7560993156880157974",
+      "category": "Cars",
+      "file": "videos/7560993156880157974.mp4",
+      "duration": 22.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A black Audi sedan is parked at an angle next to a puddle, viewed from its rear. Trees are in the background. The car's taillights are on, reflecting in the water."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 7.0,
+          "visual_description": "A closer shot of the black Audi's rear, showing the taillights, diffuser, and quad exhaust tips reflecting in the puddle. A bridge and forested hills are in the background."
+        },
+        {
+          "idx": 3,
+          "start": 7.0,
+          "end": 10.0,
+          "visual_description": "A low-angle front view of the black Audi sedan, parked partially in a puddle. The front grille, headlights, and custom wheels are visible, with trees and water in the background."
+        },
+        {
+          "idx": 4,
+          "start": 10.0,
+          "end": 14.0,
+          "visual_description": "A close-up side view of the rear wheel and fender of the black Audi, showcasing the lowered suspension and custom silver multi-spoke wheel reflecting in the water."
+        },
+        {
+          "idx": 5,
+          "start": 14.0,
+          "end": 18.0,
+          "visual_description": "A side profile of the black Audi, parked with its rear tire just touching the water's edge. A forested hillside with autumn colors and a power line tower are in the background under a cloudy sky."
+        },
+        {
+          "idx": 6,
+          "start": 18.0,
+          "end": 22.0,
+          "visual_description": "A wider front view of the black Audi, parked on a dirt and grass bank next to a body of water. Tall trees and a distant forested landscape are visible under a grey sky."
+        }
+      ]
+    },
+    {
+      "video_id": "7551929878774287634",
+      "category": "Shows",
+      "file": "videos/7551929878774287634.mp4",
+      "duration": 34.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 28.0,
+          "visual_description": "A woman with brown hair, wearing a blue shirt, sits in a silver convertible car parked on a gravel driveway, holding a white box. She is talking to the camera. Trees and a small wooden building are in the background."
+        },
+        {
+          "idx": 2,
+          "start": 28.0,
+          "end": 33.0,
+          "visual_description": "The woman in the silver convertible adjusts her hair, puts on sunglasses, smiles, and then starts to drive the car away from the gravel driveway. The camera shows a wider view of the car and the surrounding trees and building."
+        }
+      ]
+    },
+    {
+      "video_id": "7521173994439970066",
+      "category": "Outfit",
+      "file": "videos/7521173994439970066.mp4",
+      "duration": 21.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 2.0,
+          "visual_description": "A grid featuring 42 pairs of various all-black sneakers is shown on a white background, with the text \"Black shoes.\" centrally displayed."
+        },
+        {
+          "idx": 2,
+          "start": 2.0,
+          "end": 5.0,
+          "visual_description": "A new arrangement displays 12 pairs of sneakers against a light gray background, featuring mostly black shoes with some white elements like soles and stripes, and the word \"Black\" is visible in the center."
+        },
+        {
+          "idx": 3,
+          "start": 5.0,
+          "end": 8.0,
+          "visual_description": "The arrangement of 12 pairs of sneakers on a light gray background shifts, showing different black shoes with white accents, while the word \"Black\" is still displayed."
+        },
+        {
+          "idx": 4,
+          "start": 8.0,
+          "end": 12.0,
+          "visual_description": "A grid containing 30 pairs of sneakers appears on a white background, displaying primarily black shoes with occasional white, gray, or brown details."
+        },
+        {
+          "idx": 5,
+          "start": 12.0,
+          "end": 15.0,
+          "visual_description": "The grid of 30 pairs of sneakers on a white background is refreshed with a new selection of shoes, maintaining the theme of mostly black footwear with diverse accents."
+        },
+        {
+          "idx": 6,
+          "start": 15.0,
+          "end": 17.0,
+          "visual_description": "A smaller grid showcases 9 pairs of sneakers on a white background, featuring predominantly black shoes with some white elements."
+        },
+        {
+          "idx": 7,
+          "start": 17.0,
+          "end": 21.0,
+          "visual_description": "The scene reverts to a large grid of 30 pairs of sneakers on a white background, presenting a wide array of mostly black shoes accented with other colors."
+        }
+      ]
+    },
+    {
+      "video_id": "6969971930942180614",
+      "category": "Food",
+      "file": "videos/6969971930942180614.mp4",
+      "duration": 42.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 15.0,
+          "visual_description": "A man excitedly receives a plate with a large breakfast crunchwrap, a pile of tater tots, and a small container of chipotle mayo. He picks up the crunchwrap, takes a large bite, and chews contentedly. After finishing, he smiles, and the plate is empty except for crumbs, a glass, and the empty mayo container, which he then hands back."
+        },
+        {
+          "idx": 2,
+          "start": 15.0,
+          "end": 29.0,
+          "visual_description": "A man excitedly receives a plate holding a spicy fried chicken sandwich, a mound of waffle fries, and sliced green and red bell peppers. He picks up the large sandwich, takes a big bite, and chews with satisfaction. After finishing, he sits on a couch, smiles, and the plate is empty except for crumbs, which he then hands back."
+        },
+        {
+          "idx": 3,
+          "start": 29.0,
+          "end": 41.0,
+          "visual_description": "A man excitedly receives a baking sheet with a large rectangular bulgogi pizza topped with peppers and onions. He uses a spatula to lift a slice of pizza, takes a bite, and chews. After finishing, he smiles, holding a napkin to his mouth, and the baking sheet is empty except for some crumbs and a crumpled napkin, which he then hands back."
+        }
+      ]
+    },
+    {
+      "video_id": "7522158352416165126",
+      "category": "Beauty Care",
+      "file": "videos/7522158352416165126.mp4",
+      "duration": 59.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 4.0,
+          "visual_description": "A gloved hand uses a white and blue microcurrent device to treat the acne-covered face of a person. Mist surrounds the face, suggesting a steaming process."
+        },
+        {
+          "idx": 2,
+          "start": 4.0,
+          "end": 9.0,
+          "visual_description": "An animated human skull with glowing red eyes is displayed, featuring yellow, beaded structures resembling lymph nodes draped around its jaw and neck."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 14.0,
+          "visual_description": "The scene returns to the person's face being treated with the microcurrent device. The gloved hand moves the device across the lower cheek, with mist still visible."
+        },
+        {
+          "idx": 4,
+          "start": 14.0,
+          "end": 22.0,
+          "visual_description": "A close-up shows the gloved hand continuing to move the microcurrent device over the person's wet, acne-affected skin on the cheek and jawline, with steam rising."
+        },
+        {
+          "idx": 5,
+          "start": 22.0,
+          "end": 29.0,
+          "visual_description": "The camera angle shifts slightly, showing the microcurrent device being applied to the person's cheek and chin area. The face is visibly wet and covered in cystic acne, enveloped in mist."
+        },
+        {
+          "idx": 6,
+          "start": 29.0,
+          "end": 43.0,
+          "visual_description": "The gloved hand skillfully maneuvers the microcurrent device across different areas of the person's face, including the cheek, jawline, and near the eye, emphasizing the massaging action amidst the mist."
+        },
+        {
+          "idx": 7,
+          "start": 43.0,
+          "end": 57.0,
+          "visual_description": "The treatment continues as the microcurrent device is moved along the lower part of the face. The brand logo 'NYON DERMA' appears at the bottom of the screen as the treatment progresses."
+        }
+      ]
+    },
+    {
+      "video_id": "7449861174742600982",
+      "category": "Sports",
+      "file": "videos/7449861174742600982.mp4",
+      "duration": 36.0,
+      "segments": [
+        {
+          "idx": 1,
+          "start": 0.0,
+          "end": 5.0,
+          "visual_description": "A female news anchor speaks in front of a green screen displaying a track race, with a small insert of an athlete running on a track circled in red."
+        },
+        {
+          "idx": 2,
+          "start": 5.0,
+          "end": 9.0,
+          "visual_description": "The screen splits; the top shows the news anchor speaking, while the bottom displays a track race from a wide angle, then zooms to an athlete preparing for the start."
+        },
+        {
+          "idx": 3,
+          "start": 9.0,
+          "end": 16.0,
+          "visual_description": "The screen remains split, with the news anchor on top and a wide shot of multiple athletes starting and running a 100m race on the track below."
+        },
+        {
+          "idx": 4,
+          "start": 16.0,
+          "end": 26.0,
+          "visual_description": "An aerial view of a track race shows several athletes running, with one athlete in a light blue top jogging significantly behind the others."
+        },
+        {
+          "idx": 5,
+          "start": 26.0,
+          "end": 33.0,
+          "visual_description": "The scene changes to a close-up of a female athlete in a blue and yellow top smiling, then cuts back to a wide shot of the track showing the slow athlete in a light blue top jogging towards the finish line, far behind."
+        },
+        {
+          "idx": 6,
+          "start": 33.0,
+          "end": 36.0,
+          "visual_description": "A female athlete in a blue and yellow top, likely a fast finisher, walks happily on the track, smiling at the camera, while the slow runner is visible in the distant background."
+        }
+      ]
+    }
+  ],
+  "n_videos": 20,
+  "n_segments": 90
+}
