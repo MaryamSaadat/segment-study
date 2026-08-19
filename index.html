@@ -20,6 +20,10 @@
     }
   }
   *{box-sizing:border-box}
+  /* The UA's [hidden]{display:none} rule loses to any ID selector that sets
+     display -- #app{display:flex} outranks it, so hiding #app did nothing and
+     the finished screen rendered below it, off-screen. Force it. */
+  [hidden]{display:none !important}
   html,body{height:100%}
   body{margin:0;background:var(--bg);color:var(--ink);overflow:hidden;
     font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -177,8 +181,17 @@
   .nav button:disabled{opacity:.45;cursor:not-allowed}
   .warn{color:var(--no);font-size:12.5px;display:none}
 
-  #finished{text-align:center;padding:16vh 20px}
-  #finished h1{font-size:26px;margin:0 0 8px}
+  #finished{height:100dvh;overflow-y:auto;display:flex;align-items:center;justify-content:center;
+    padding:5vh 20px}
+  #finished[hidden]{display:none}
+  .fwrap{max-width:620px;text-align:center;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;box-shadow:var(--shadow);padding:40px 36px}
+  .tick{width:58px;height:58px;margin:0 auto 18px;border-radius:50%;background:var(--yes-bg);
+    color:var(--yes);font-size:30px;line-height:58px;font-weight:700}
+  #finished h1{font-size:23px;margin:0 0 10px;line-height:1.35}
+  .flead{font-size:15.5px;margin:0 0 18px}
+  .fmeta{color:var(--muted);font-size:13.5px;margin:0 0 18px}
+  .fnote{color:var(--muted);font-size:13px;margin:0 0 22px}
 
   /* narrow screens: let it stack and scroll rather than crush the video */
   @media (max-width:900px){
@@ -472,9 +485,14 @@
 </div>
 
 <div id="finished" hidden>
-  <h1>All done &mdash; thank you!</h1>
-  <p id="finishSummary" style="color:var(--muted)"></p>
-  <p><button class="ghost" id="dlBtn2">Download my responses</button></p>
+  <div class="fwrap">
+    <div class="tick">&#10003;</div>
+    <h1>Thank you &mdash; your responses have been submitted.</h1>
+    <p class="flead">You have completed the study. You can close this window now.</p>
+    <p id="finishSummary" class="fmeta"></p>
+    <p class="fnote">If you have any questions, contact Maryam Cheema (mcheema2@asu.edu).</p>
+    <p><button class="ghost" id="dlBtn2">Download a copy of my responses</button></p>
+  </div>
 </div>
 
 <script>
